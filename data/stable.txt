@@ -155,6 +155,7 @@ actionBarTrailingFullWidth_dvN-MP
 actionBarTrailing_dvN-MP
 actionBar_81IzEA
 actionBar_8UbsPg
+actionBar_DW364s
 actionBar_JyxBSo
 actionBar_dvN-MP
 actionBar_fXYEi6
@@ -245,6 +246,7 @@ action_oM6oxI
 action_pFuVlX
 action_sBdlOA
 action_wc8r43
+action_xvJRtY
 action_zKhp-v
 actionable_6J1QX8
 actionable_GsRAr8
@@ -316,6 +318,7 @@ actions_v-SWvq
 actions_vkK3UW
 actions_wc8r43
 actions_wcbYIk
+actions_xvJRtY
 actions_y2dW7E
 actions_yu8zQD
 actions_zwAwyT
@@ -904,6 +907,7 @@ arrow_i6K3dY
 arrow_jCEr5v
 arrow_rh88Fa
 arrows_lgwLHA
+arrows_nS9Yqn
 artBackdropImage_tTlCcY
 artBackdrop_tTlCcY
 artBox_M5fVqw
@@ -984,6 +988,7 @@ assetControls_Z7qi7m
 assetImage_Yr443h
 assetImage_fjEEwW
 assetLayers_pGS-85
+assetMedia_6govNl
 assetSection_GFcYTa
 assetTile_IxwVgM
 assetTile_SIFeFa
@@ -995,6 +1000,7 @@ asset_06M6oI
 asset_1FzWi5
 asset_3tNs0W
 asset_6Qs7DF
+asset_6govNl
 asset_GOn4W8
 asset_IxwVgM
 asset_Nb2C1J
@@ -1410,7 +1416,6 @@ backRow_0F3_JZ
 backSplash_LdyRKS
 back_NKrv-e
 back_ZTKX02
-back_nS9Yqn
 back_v8co33
 back_vDbele
 backdropFallback_2njDLD
@@ -1774,6 +1779,7 @@ banner_97cZH-
 banner_98tF3N
 banner_BTjcfU
 banner_B_p0HC
+banner_CK7KQn
 banner_Dua8sd
 banner_ESecGU
 banner_FNohsR
@@ -2406,6 +2412,7 @@ breadcrumbs_DOXz-7
 breadcrumbs_MU-f9x
 breadcrumbs_V6GqRc
 breadcrumbs_qWWJcE
+breakWord_6govNl
 bringToFront_NKrv-e
 brokenImageIconWrapper_RBVWdO
 brokenImageIcon_6Nj8Wo
@@ -3297,7 +3304,6 @@ categories_Mqg79R
 categories_Rrs1HT
 categories_nNq2Vb
 categories_tLas8J
-categoryBuild_wfmW80
 categoryColumn_Yg_nqe
 categoryContainer_JPK15v
 categoryContainer_KG5liV
@@ -3331,18 +3337,13 @@ categoryList_X9_kMu
 categoryList_gYY06b
 categoryList_vhuLMo
 categoryLoader_pfg7YF
-categoryModel_wfmW80
 categoryName_d2GpC2
 categoryName_wYAXYX
-categoryOp_wfmW80
-categoryOther_wfmW80
 categoryPill_40yGEf
 categoryPill_X9_kMu
 categoryPill_ufks4w
-categoryPlatform_wfmW80
 categoryRow_R3nPjw
 categoryRow_kU9idL
-categorySandbox_wfmW80
 categorySectionCollapsed_6c9R7U
 categorySectionCollapsed_jerwYp
 categorySectionLast_3dKq9h
@@ -3357,7 +3358,16 @@ categorySectionNitroLocked_jerwYp
 categorySection_3dKq9h
 categorySection_6c9R7U
 categorySection_jerwYp
-categorySetup_wfmW80
+categorySlot0_wfmW80
+categorySlot1_wfmW80
+categorySlot2_wfmW80
+categorySlot3_wfmW80
+categorySlot4_wfmW80
+categorySlot5_wfmW80
+categorySlot6_wfmW80
+categorySlot7_wfmW80
+categorySlot8_wfmW80
+categorySlot9_wfmW80
 categorySubGroup_XImR1K
 categorySubGroup_pWbzFM
 categoryText_R3nPjw
@@ -3365,8 +3375,6 @@ categoryText_d2GpC2
 categoryText_kU9idL
 categoryText_wYAXYX
 categoryTitle_0fmckH
-categoryTool_wfmW80
-categoryWorktree_wfmW80
 categoryWrapper_Mqg79R
 category_EMttMj
 category_LK7v3N
@@ -3427,10 +3435,12 @@ centeredSection_XBXDcd
 centeredSection_YuplL1
 centeredSection_Zw-dUC
 centeredSection_nhgNJ0
+centeredText_DW364s
 centeredText_L3IVKa
 centeredText_YumanG
 centered_QQ_HWZ
 centered_hFq1lM
+centered_xUm6kF
 centeringBuffer_efZcjx
 centeringContainer_1TNd4r
 centeringWrapper_IMhZPA
@@ -4218,9 +4228,11 @@ closeButton_0jpYct
 closeButton_3h-1-Q
 closeButton_5tvYxx
 closeButton_6g5Jai
+closeButton_6govNl
 closeButton_7dkpUR
 closeButton_81IzEA
 closeButton_9-BcHq
+closeButton_DW364s
 closeButton_H_fMGO
 closeButton_HbY48n
 closeButton_IM8diO
@@ -5414,6 +5426,7 @@ container_cNq9YB
 container_cakDOb
 container_cbVzxY
 container_cbdg5m
+container_cbk4ss
 container_cidbEB
 container_clpvxq
 container_cmkR8z
@@ -5886,6 +5899,7 @@ content_Bu4Al8
 content_CM-7MR
 content_CPqUlz
 content_DGtEk4
+content_DW364s
 content_DuCnkE
 content_E4U_PW
 content_EDKX0U
@@ -6197,6 +6211,7 @@ copyContainer_Q7Cp1t
 copyContainer_wqxR8-
 copyEventButton_6ew4r1
 copyEventButton_LSN_s0
+copyGroup_6govNl
 copyIconButton_5cFAmt
 copyIcon_jKs4FP
 copyId_LSN_s0
@@ -6452,6 +6467,7 @@ ctaTitle_z8Rc8M
 ctaVisible_EaQw3u
 cta_0FCMV2
 cta_6DCDRW
+cta_6govNl
 cta_7NOr2f
 cta_D8O-nd
 cta_EaQw3u
@@ -6879,6 +6895,7 @@ desktopMenuMore_xZceUX
 desktopSubMenuItem_EjFwfh
 desktopSubMenuItem_xZceUX
 desktopTooltip_Q-b9cd
+desktop_3zSH5d
 desktop_Vt9KVO
 destinationIcon__M7qrc
 destinationIcon_dJk4eQ
@@ -7994,6 +8011,8 @@ emojiImage_v5GRiK
 emojiInputContainer_-DBVaP
 emojiInput_lri6vO
 emojiItemDisabled_CYfsXH
+emojiItemDragging_mq6_DG
+emojiItemDropTarget_mq6_DG
 emojiItemLarge_6OcK5D
 emojiItemLarge_mq6_DG
 emojiItemMedium_6OcK5D
@@ -8121,6 +8140,7 @@ emptyContainer_zD90Gk
 emptyContent_MIigO5
 emptyCopy_yqbgbe
 emptyDescription_p-On7-
+emptyErrorImage_yqbgbe
 emptyError_VVADeK
 emptyForum_8AE1Qq
 emptyGuildUpsell_dCw_12
@@ -8145,6 +8165,7 @@ emptyIcon_SkOY6k
 emptyIcon_pHGfKY
 emptyImage_cCvpJP
 emptyImage_tx7CkF
+emptyImage_yqbgbe
 emptyInfo_MIigO5
 emptyLeaderboardContainer_yz6RlA
 emptyMainCard_BkGrJJ
@@ -8171,6 +8192,7 @@ emptyRolesText_YEKbw3
 emptyRoles_YEKbw3
 emptyRowContainer_mssHMP
 emptyRowText_mssHMP
+emptyScreen_yqbgbe
 emptySearchResultsContainer_Y0zS90
 emptySearchResultsContainer_eCEVGd
 emptySearchSubtitle_RRDnyC
@@ -8250,6 +8272,7 @@ emptyState_p-On7-
 emptyState_r_sI87
 emptyState_tVJ6Al
 emptyState_yX-kzH
+emptyState_yqbgbe
 emptyState_zS9TPG
 emptySubtitle_cCvpJP
 emptySwatch_IYvnYl
@@ -8314,6 +8337,7 @@ endContainer_H8nOze
 endContainer_OhOESF
 endContent_H8nOze
 endDragging_LGRor2
+endMark_wfmW80
 endOfFeed_XBXDcd
 endScreenCardPortrait_hFq1lM
 endScreenCard_hFq1lM
@@ -9451,9 +9475,8 @@ forwardPreview_N34jMW
 forwardPreview_NT_mOQ
 forwardPreview_RY09g2
 forwardPreview_vpXHXg
-forwardText_xvJRtY
-forward_nS9Yqn
-forward_xvJRtY
+forwardText_lAjMnK
+forward_lAjMnK
 fractionalNitroPreviewContainer_w2vPtx
 fractionalNitroRive_ChoWR3
 fractionalPremiumAccountCredit_ysRrD_
@@ -9857,6 +9880,7 @@ globalGame_M5fVqw
 globalGames_eVi7eB
 globalHeader_eVi7eB
 globalName_42Xsjf
+globalStats_NgozOX
 globe_6tX_8K
 globe_ZjlY6O
 globe_eVi7eB
@@ -9943,7 +9967,9 @@ gradient_-6JdM0
 gradient_08xPzs
 gradient_1i8KgA
 gradient_2i8Bfm
+gradient_6govNl
 gradient_BorJ2C
+gradient_DW364s
 gradient_IBwvwD
 gradient_LCY8WT
 gradient_PHnyXK
@@ -11071,6 +11097,7 @@ header_Wg0Hyy
 header_Wm3wgw
 header_Wp3SYH
 header_WrOgGp
+header_XEgn-F
 header_XFjmsP
 header_XH4OpX
 header_XLKukn
@@ -11126,7 +11153,6 @@ header_fXYEi6
 header_fv75R2
 header_g-OkTl
 header_hFJ_PX
-header_hNjocA
 header_hm_rAU
 header_hvcsgP
 header_i44TZ4
@@ -11267,6 +11293,7 @@ heading_7EwAPl
 heading_9jC23S
 heading_C77viY
 heading_CtY5AU
+heading_DW364s
 heading_EVXXpI
 heading_EtMz-6
 heading_F5GIU2
@@ -11350,6 +11377,7 @@ heroAssetVideo_dBeChg
 heroAssetWrapper_CXA5dw
 heroAssetWrapper_ZzrVHV
 heroAsset_-l8fcd
+heroAsset_DW364s
 heroAsset_ZzrVHV
 heroAsset_dBeChg
 heroBackground_-l8fcd
@@ -11410,6 +11438,7 @@ heroSlot_b0Gizz
 heroVideoVisible_fBxaQT
 heroVideo_fBxaQT
 heroWrapper_yZ_lS-
+hero_DW364s
 hero_MIigO5
 hero_McxBUZ
 hero_R0WNX5
@@ -11878,7 +11907,6 @@ iconUploadContainer_lbddpW
 iconUploader_QwhJ8I
 iconVisibility_Wx6SnQ
 iconVisibility_yOdhm_
-iconVisual_hNjocA
 iconWindows_2zQQDh
 iconWithChannelInfo_Wx6SnQ
 iconWithGuildIcon_NKPsbl
@@ -12482,6 +12510,7 @@ infoCardValue_2ciB6o
 infoCard_2ciB6o
 infoCard_hNFXXu
 infoCircle_cMquG7
+infoColumn_6govNl
 infoContainerExclusive_gtEi_P
 infoContainerParent_iXc8Nc
 infoContainer_01aEQa
@@ -12496,6 +12525,7 @@ infoContainer_iXc8Nc
 infoContainer_sSVWje
 infoContainer_xSUNKU
 infoContentSection_gtEi_P
+infoContent_6govNl
 infoDot_BTjcfU
 infoExpandedGuildContainer_xSUNKU
 infoExpandedGuildInfo_xSUNKU
@@ -12603,6 +12633,7 @@ inlineImageMedia_XFAI1O
 inlineImage_XFAI1O
 inlineMediaEmbed_XyW1ZT
 inlineStrikethroughPrice_LDGylj
+inlineSuggestions_yqbgbe
 inlineSwitch_JssJMN
 inlineTag_fXYEi6
 inlineTextArea_t3sUMN
@@ -12982,6 +13013,7 @@ italicPrompt_rmCN9_
 italic_pRc8IG
 italics_nsjAhz
 itemApplicationHome_1nVkKR
+itemBeforeChip_OIgnB_
 itemBodyContainer_NKrv-e
 itemBodyInner_NKrv-e
 itemCard_-7KzVR
@@ -12999,6 +13031,7 @@ itemDetailNew_tVJ6Al
 itemDetail_tVJ6Al
 itemDetailsSection_gtEi_P
 itemFilled_jqZBm0
+itemFramed_OIgnB_
 itemGroup_Hjz4i6
 itemHighlighted_Cv_a5E
 itemIconBackground__E1q45
@@ -13038,6 +13071,7 @@ item_KXlsKA
 item_KyI_aY
 item_M3qk4j
 item_NgozOX
+item_OIgnB_
 item_Tek8Yo
 item_Wzc60b
 item_XtY2mm
@@ -13245,6 +13279,7 @@ label_5cyhKQ
 label_8b5Lkq
 label_Ax3P1g
 label_BkGrJJ
+label_CK7KQn
 label_D4-WfD
 label_EtMz-6
 label_FOCwq3
@@ -13280,6 +13315,7 @@ label_tMMtah
 label_uH52YQ
 label_vDbele
 label_vTUVyc
+label_xvJRtY
 label_yW5Dvc
 labeled_9EByBZ
 labeled_vDbele
@@ -15979,6 +16015,7 @@ overflowTooltip_zln_tS
 overflowWrapper_yoCgi_
 overflow_7V4PrP
 overflow_NbMTpy
+overflow_OIgnB_
 overflow_Xa_Vtp
 overflow_Zar2Rk
 overflow__WDjet
@@ -16111,7 +16148,6 @@ packHeader_dCw_12
 packIcon_FYYAJZ
 packIcon_ufks4w
 packRemove_6c9R7U
-packRemove_jerwYp
 packet_M6YrsX
 packsButtonHost_FYYAJZ
 padColumn_xFRALB
@@ -16443,20 +16479,36 @@ periodCell_8bbvwJ
 periodColumn_1iGxjJ
 periodColumn_8bbvwJ
 periodText_C5I5rf
+perkCardAssetContainer_6govNl
+perkCardAsset_6govNl
 perkCardContainerExpanded_hNerlt
 perkCardContainer_hNerlt
 perkCardDescription_hNerlt
 perkCardEarlyAccessBadge_hNerlt
 perkCardHeading_hNerlt
+perkCardIcon_DW364s
 perkCardImageContainer_ua3BFY
 perkCardImage_ua3BFY
 perkCardNewBadge_hNerlt
+perkCardScrollerScrollable_DW364s
+perkCardScroller_DW364s
+perkCardText_6govNl
+perkCardText_DW364s
+perkCard_6govNl
+perkCard_DW364s
 perkCard_akL5Ip
 perkCard_hNerlt
 perkCard_ua3BFY
 perkCardsContainerSpacingSettings_yZ_lS-
 perkCardsContainer_3DtxSY
+perkCardsOneColumn_DW364s
+perkCardsThreeColumns_DW364s
+perkCardsTwoColumns_DW364s
+perkCards_6govNl
+perkCards_DW364s
 perkCell_twYJsJ
+perkColumnBelowCloseButton_6govNl
+perkColumn_6govNl
 perkContainer_o7nzA2
 perkContent_akL5Ip
 perkDescription_QlMsA2
@@ -16476,6 +16528,7 @@ perkIcon_o7nzA2
 perkIcon_pfAnCE
 perkIcon_xZJtlG
 perkIcon_zpaDaP
+perkList_6govNl
 perkList_akL5Ip
 perkRowContainer_nFRzXP
 perkRowInactive_xZJtlG
@@ -16490,6 +16543,7 @@ perkText_zpaDaP
 perkThumbnailImage_akL5Ip
 perkThumbnail_akL5Ip
 perkTitleRow_akL5Ip
+perkTitle_6govNl
 perkTitle_no-mtA
 perk_R69lUn
 perk_Yo0T3x
@@ -16667,6 +16721,7 @@ placeholderBar_6BQISv
 placeholderCard_7tmNTL
 placeholderCard_RGwqSL
 placeholderCard_V8WkT_
+placeholderCard_yqbgbe
 placeholderContainer_ECBSq8
 placeholderCoverGrid_6BQISv
 placeholderCover_6BQISv
@@ -16680,13 +16735,12 @@ placeholderImg_7tmNTL
 placeholderItem_L1rekt
 placeholderLine_oEcaml
 placeholderLines_oEcaml
-placeholderLines_yqbgbe
 placeholderMask_OkKLIP
 placeholderMedia_oEcaml
 placeholderName__B28cF
+placeholderResult_yqbgbe
 placeholderRow__B28cF
 placeholderRow_h22-jR
-placeholderRow_yqbgbe
 placeholderRows_h22-jR
 placeholderSection__B28cF
 placeholderSizer_CJLDJI
@@ -18422,7 +18476,6 @@ resultWrapper_ffBc3q
 result_H8nOze
 result_RYejui
 result_ffBc3q
-result_hNjocA
 result_hm_rAU
 resultsArea_a1DYes
 resultsBlockedImage_3Zk3yP
@@ -18732,6 +18785,7 @@ root_4HfQya
 root_4lTkMQ
 root_5g37Xg
 root_6J6zfg
+root_6govNl
 root_7N-Bri
 root_8JQJle
 root_8ndjEj
@@ -18740,6 +18794,7 @@ root_AtvFBu
 root_BQi7pE
 root_CJLDJI
 root_CPqUlz
+root_DW364s
 root_FNz3hO
 root_FowdXv
 root_GDLuYm
@@ -18981,6 +19036,7 @@ row__ThwoA
 row_ah9SVt
 row_axd_gA
 row_cSRpF3
+row_cbk4ss
 row_cmkR8z
 row_d8EjQE
 row_dCcwgH
@@ -18989,7 +19045,6 @@ row_eI9JXH
 row_fzU3RU
 row_grK-Uf
 row_hNQR4j
-row_hNjocA
 row_iMtCVa
 row_j5xNzb
 row_j91dtz
@@ -19101,6 +19156,8 @@ saturation_aD5zqo
 saturation_qOZw1R
 saveNoticeContainer_FzHZZG
 saveNoticeContainer_UyQMSC
+saveSpinnerItem_xvJRtY
+saveSpinner_xvJRtY
 savedStatusIcon_zwAwyT
 savedStatus_zwAwyT
 scaleContainer_6VEs7c
@@ -19365,6 +19422,7 @@ search__xoAVS
 search_bWCaDq
 search_i16Ad0
 search_nAU-CT
+search_nS9Yqn
 searchableSelect_uFkqU2
 searchable_uFkqU2
 searchbar_4jc9pl
@@ -20821,12 +20879,14 @@ squircleBorder_WJj4ku
 squircleIconWrapper_WJj4ku
 squircleIcon_o4eL8l
 stackCountIndicator_y2dW7E
+stackFramed_OIgnB_
 stackTile_p87Rny
 stackTraceCode_WnAwLj
 stackTraceCode__srsUG
 stackTraceFunction_LSN_s0
 stackTraceLocation_LSN_s0
 stackTrace__srsUG
+stack_OIgnB_
 stack_TWWX0S
 stack_dyTp5R
 stack_f4VuTX
@@ -20871,8 +20931,10 @@ stage_wF0-QX
 stage_zTijXM
 staging_RdTe0y
 stampToolEmoji_-Swv-I
+standaloneBlock_yqbgbe
 standaloneContainer_DKMuWq
 standaloneContentWrapper_0GyuUa
+standaloneLoadingFade_yqbgbe
 standaloneRadioIndicator_oJuRbG
 standalone_Og3lGk
 standardFooter_3h-1-Q
@@ -21547,14 +21609,16 @@ suggestedColor_BorJ2C
 suggestedColors_BorJ2C
 suggestedFooter_Gi8li2
 suggestedGames_pjlCBO
+suggestedGroup_lm2_KW
 suggestedSeparator_nhgNJ0
 suggestedSkuPreview_Gi8li2
 suggestedText_Gi8li2
+suggestionContent_yqbgbe
 suggestionGrid_wYAXYX
 suggestionIcon_yqbgbe
-suggestionLabel_yqbgbe
 suggestionPlaceholderLabel_lm2_KW
 suggestionPlaceholder_lm2_KW
+suggestionPlaceholder_yqbgbe
 suggestionRow_yqbgbe
 suggestionRows_yqbgbe
 suggestion_AV6l5m
@@ -22100,6 +22164,7 @@ textContent_yH_g_W
 textContent_yId8-H
 textEmoji_ZMR-xe
 textFill_sHD20e
+textGroup_6govNl
 textGroup_FNz3hO
 textGroup_Yr443h
 textGroup_Zw-dUC
@@ -22190,6 +22255,7 @@ text_Zdr5Tz
 text_b0p2td
 text_bUVZ5n
 text_c0R49h
+text_cbk4ss
 text_cidbEB
 text_cmkR8z
 text_csMpAf
@@ -22200,7 +22266,6 @@ text_gYY06b
 text_gduzfv
 text_gec8jb
 text_gmkdZC
-text_hNjocA
 text_iPdE83
 text_ibfawj
 text_jPuNMC
@@ -22692,7 +22757,6 @@ titleGroup_uWfwNv
 titleIcon_7NOr2f
 titleIcon_dzgIu6
 titleIcon_fWPGCD
-titleIcon_hNjocA
 titleIcon_pU9D6x
 titleImage_Hp7Rhb
 titleInput_omcAqa
@@ -22845,7 +22909,6 @@ title_g4KcSq
 title_gW5-F4
 title_gt10gI
 title_h8p9mQ
-title_hNjocA
 title_hYPoP0
 title_hoUSYf
 title_iWNou2
@@ -22941,6 +23004,7 @@ toggleExpandColumn_oHohlU
 toggleExpandIcon_HxSvbL
 toggleRow_qpHMhc
 toggleSwitch_dolXFt
+toggleText_Tek8Yo
 toggle_62dgo7
 toggle_EtMz-6
 toggle_Tek8Yo
@@ -23169,6 +23233,7 @@ track_OnqacX
 track_OsOF_9
 track_RHyl8o
 track_TPSqXu
+track_cbk4ss
 track_p3RiOL
 tracksOuter_wUYaqe
 tracksPlayhead_wUYaqe
@@ -24052,7 +24117,6 @@ visible_v966Ys
 visible_yDAPhH
 visualMediaItemContainer_idVBIj
 visual_M5fVqw
-visual_hNjocA
 visuallyHidden_M2FQyv
 visuallyHidden_QDEryd
 voiceAvatar_NdapwK
@@ -24225,6 +24289,7 @@ watchActionContainer_NemNeq
 watchButton_FQ6w_n
 watchButton_NemNeq
 watchStreamRow_NzHADT
+waterfallEnded_wfmW80
 waterfallHead_wfmW80
 waterfallRowSelected_wfmW80
 waterfallRow_wfmW80

@@ -2692,6 +2692,7 @@ button_02LA0a
 button_0fmckH
 button_257E9L
 button_25jwsA
+button_25pEyg
 button_2x8-Qn
 button_3MXiRB
 button_5HupHs
@@ -4727,7 +4728,6 @@ compactFallback_JeyAv-
 compactFlyingWumpusAsset_Rl3g05
 compactFlyingWumpusContainer_Rl3g05
 compactGiftPromotionBannerContainer_FPIV9y
-compactGiftPromotionBanner_FPIV9y
 compactHammerContainer_Rl3g05
 compactHammerTrinket_Rl3g05
 compactHeader_LlTAVD
@@ -10053,6 +10053,7 @@ giftPreviewTextContainer_k5WUYl
 giftPreviewTitle_k5WUYl
 giftPreview_ZwzaBx
 giftPromoCard_yZ_lS-
+giftPromotionBanner_FPIV9y
 giftRecipientButton_-uIKIT
 giftRecipientContainer_-uIKIT
 giftRecipientInfo_YdCAz2
@@ -11850,7 +11851,6 @@ highlight_3ijjdb
 highlight_5GqXgh
 highlight_VJ2PfF
 highlight_hqZPsU
-highlightedOverlayButton_7NOr2f
 highlightedWrapper_NhhdQn
 highlighted_0XT54_
 highlighted_2x8-Qn
@@ -12531,6 +12531,8 @@ iframe_t1zeBE
 iframe_zZJGmH
 ignoredFileListItem_Z7qi7m
 ignored_7NOr2f
+illustrationCrop_sYj23M
+illustrationPad_sYj23M
 illustrationWrapper_RL7BaR
 illustration_0FCMV2
 illustration_3vxkcg
@@ -12542,6 +12544,7 @@ illustration_SlQp4P
 illustration_VHp4GX
 illustration_aW7QJp
 illustration_hF04I1
+illustration_sYj23M
 illustration_w7O_VU
 imageAccessory_M3qk4j
 imageAccessory_W6wEGA
@@ -14057,6 +14060,7 @@ listElementWrapper_5tvYxx
 listElement_5tvYxx
 listEmpty__xoAVS
 listHeader_6INOAT
+listHeader_pqm5Ls
 listHeight_EwKtHG
 listIcon_8Ges7q
 listImage_8Ges7q
@@ -15653,9 +15657,12 @@ newBadge_yKgk8T
 newContentCard_mgabta
 newContentDot_Gi8li2
 newContentDot_K8U7Ed
+newContentDot_ltNcM4
 newContentDot_mgabta
 newContentDot_y4ZEM5
+newContentLink_mgabta
 newContentRow_mgabta
+newContentText_mgabta
 newDot_X9_kMu
 newFillPlaying_3lradj
 newLine_T14dfz
@@ -23478,6 +23485,7 @@ titleGroup_2dzrtJ
 titleGroup_dcNks8
 titleGroup_dzgIu6
 titleGroup_uWfwNv
+titleHeading_ltNcM4
 titleHidden_gjSLrr
 titleHidden_y6j2fV
 titleIcon_7NOr2f
@@ -23759,6 +23767,7 @@ togglesGroup_4reOaD
 toggles_FOCwq3
 token_oN4GaH
 toolBody_hNFXXu
+toolDivider_-Swv-I
 toolHeader_hNFXXu
 toolIcon_7k3UJm
 toolPath_GFcYTa
@@ -25247,6 +25256,7 @@ withQuestHomeHeroContent_hjotnx
 withReward_ZpiYBj
 withShadow_cR4ic2
 withSubtitle_GX4h9d
+withText_25pEyg
 withText_9U6LUN
 withThumbnail_dUw4ZS
 withTier0Rim_1nVkKR

@@ -893,7 +893,6 @@ arrowIcon_2ciB6o
 arrowIcon_W1lBQu
 arrowIcon__15efM
 arrowIcon_qqd5cg
-arrow_0SbMe2
 arrow_2LrOmL
 arrow_5HupHs
 arrow_5nm40Y
@@ -1149,6 +1148,7 @@ authorNameWrapper_QGyCSa
 authorName_QGyCSa
 authorName_Vwa3As
 authorName_Z30QVH
+authorName_tQzOJB
 authorName_tqg020
 authorName_yRVHqK
 authorOverflow_yqbgbe
@@ -1377,6 +1377,7 @@ avatar_qF1Ceg
 avatar_qvPnAz
 avatar_r9JhIo
 avatar_srJQZC
+avatar_tQzOJB
 avatar_thjc4W
 avatar_tqg020
 avatar_uKEKOI
@@ -1792,6 +1793,7 @@ banner_ESecGU
 banner_ElXkXP
 banner_FNohsR
 banner_Freh-X
+banner_GYXQdA
 banner_Iutnam
 banner_LZZfDI
 banner_Onlfe1
@@ -2219,6 +2221,7 @@ body_rMw7KK
 body_rqE2lZ
 body_stq7kb
 body_tPzYCm
+body_tQzOJB
 body_tqg020
 body_tvrI4g
 body_utybAV
@@ -4736,6 +4739,8 @@ compactInfo_C_Rpm7
 compactInfo_LlTAVD
 compactKeyContainer_Rl3g05
 compactKeyTrinket_Rl3g05
+compactPartyStatus_00XnQ6
+compactParty_00XnQ6
 compactSendGiftToUser_HYpJ9I
 compactStarContainer_Rl3g05
 compactStarTrinket_Rl3g05
@@ -4902,7 +4907,9 @@ connectAccountInfo_2Zx6d1
 connectAccountPlatformIcon_2Zx6d1
 connectAccountStep_2Zx6d1
 connectAccountUserIcon_2Zx6d1
+connectAction_thjc4W
 connectCTA_Q57f4U
+connectHeader_thjc4W
 connectedAccountChildrenNoIcon_XvCt_s
 connectedAccountChildren_XvCt_s
 connectedAccountContainerWithMetadata_XvCt_s
@@ -5093,6 +5100,7 @@ container_2CRZ2-
 container_2D_9Ek
 container_2ECWxe
 container_2IR9L0
+container_2XOHUw
 container_2ciB6o
 container_2rsQxy
 container_3-5WQ7
@@ -6184,6 +6192,7 @@ content_snAk_X
 content_srJQZC
 content_tPWp69
 content_tPzYCm
+content_tQzOJB
 content_tqapBM
 content_tu5953
 content_uCc2Ud
@@ -6345,6 +6354,7 @@ copyStateVisible_ymaupl
 copyText__B28cF
 copy_07a9AE
 copy_67I0_g
+copy_GYXQdA
 copy_HMJaME
 copy_JnchWv
 copy_MIigO5
@@ -7395,6 +7405,7 @@ dismissIcon_CFufmY
 dismissIcon_x30rfK
 dismiss_03X6FT
 dismiss_DV7fsY
+dismiss_GYXQdA
 dismiss_IGFm0V
 dismiss_IL4opx
 dismiss_V_KmCZ
@@ -9280,6 +9291,7 @@ floatingUpsell_re8xnR
 floating_8hX00r
 floating_FrbQJp
 floating_mQWzxy
+floating_seLrDE
 floating_z264eY
 flowCard_5RdDkH
 flowHeader_5RdDkH
@@ -9476,7 +9488,6 @@ footerWishlistButton_sLUoDH
 footerWithCheckbox_COIWNl
 footerWithDivider_Hbqlj0
 footer_-8GDCL
-footer_0SbMe2
 footer_14qEft
 footer_3XOBE8
 footer_3emZAO
@@ -9875,7 +9886,12 @@ gameImage_rzQMrV
 gameImage_uUFOpe
 gameInfo_2D_9Ek
 gameInstanceContainer_P2q002
+gameInviteAccessory_SOY5H6
+gameInviteFooter_SOY5H6
+gameInviteMain_SOY5H6
+gameInvitePost_SOY5H6
 gameInvitesHeaderContainer_BkGrJJ
+gameInvitesList_BkGrJJ
 gameLink_2njDLD
 gameNameClickable_UQqFnR
 gameNameContainer_Yg_nqe
@@ -10107,6 +10123,7 @@ glowRight_-FR8F3
 glow_-FR8F3
 glow_3lradj
 glow_55km3z
+glow_GYXQdA
 glow_KU0wA7
 glow_Qvb6Lo
 glow_VJxm5P
@@ -10960,6 +10977,9 @@ headerExpanded_LajYMK
 headerExpanded_S0d6w-
 headerFailure_Vs-TKU
 headerFlag_Vs_-rN
+headerFoldingActionsFolded_vhuLMo
+headerFoldingActionsInner_vhuLMo
+headerFoldingActions_vhuLMo
 headerFull_o3hXTo
 headerGlass_XH4OpX
 headerGlowFade_3emZAO
@@ -10979,6 +10999,7 @@ headerGuildName_d6AM8Z
 headerHeading_xTpzSX
 headerIconButtonSelectedCritical_tNLPJr
 headerIconButtonSelectedPositive_tNLPJr
+headerIconButtonSelected_6w6tje
 headerIconButton_6w6tje
 headerIconButton_tNLPJr
 headerIconContainer_PaxA8v
@@ -11479,6 +11500,7 @@ header_srJQZC
 header_stq7kb
 header_tIPlAi
 header_tLZg6c
+header_tQzOJB
 header_tVJ6Al
 header_thjc4W
 header_tqg020
@@ -12891,6 +12913,7 @@ infoWrapper_fWFIWa
 infoWrapper_o7iJXS
 info_0v8Ae1
 info_1a2dfO
+info_2XOHUw
 info_3tNs0W
 info_6CcrZ9
 info_76EEFv
@@ -13426,6 +13449,7 @@ items_tVJ6Al
 items_ydey4M
 jcb_4D-4dI
 jcb_monochrome_4D-4dI
+joinButton_2XOHUw
 joinButton_9dea1c
 joinButton_hVh8FI
 joinButton_mBjXoo
@@ -13814,6 +13838,7 @@ leaveActivityIcon_W1lBQu
 leaveButtonContainer_zZJGmH
 leave_W6gbBa
 leaving_4lMuzg
+leaving_GYXQdA
 leaving_nqOk3N
 leftAlignSection_6xrjZF
 leftButtons_8Ei6w_
@@ -14944,6 +14969,7 @@ messageContent_YtPzLx
 messageContent_bbJCi7
 messageContent_c3PP-T
 messageContent_k0hQNw
+messageContent_tQzOJB
 messageContent_tqg020
 messageContent_w20Das
 messageContent_yRVHqK
@@ -18557,6 +18583,7 @@ railScrolledFromTop_tDLLLe
 railSection_ncTrRG
 railTop_ncTrRG
 rail_3dKq9h
+rail_OPs0p5
 rail_f4VuTX
 rail_ncTrRG
 rail_tDLLLe
@@ -18963,6 +18990,7 @@ responseOptions_NTBINE
 responsesContainer_TfLD5L
 responsiveContainer_0fgkqL
 responsiveContainer_IRnLy8
+responsive_00XnQ6
 responsive_EhVAqL
 responsive_Vu5YPS
 responsive_XBXDcd
@@ -19304,6 +19332,7 @@ rollbackInline_POHM-Y
 roller_SRoosE
 room_v35VuH
 rootPopout_lqBqF4
+rootWithRail_QkVRhi
 rootWithShadow__KoJTP
 root_02LA0a
 root_0_PsGx
@@ -20928,6 +20957,7 @@ sizeSmall_9OQtot
 sizeSmall_ECBSq8
 sizeSmall_sg1OPw
 sizeTiny_9OQtot
+sizeToContent_x1LvFB
 sizeXSmall_sBdlOA
 sizeXXSmall_sBdlOA
 size_-9z-XO
@@ -21537,7 +21567,6 @@ stackTraceCode__srsUG
 stackTraceFunction_LSN_s0
 stackTraceLocation_LSN_s0
 stackTrace__srsUG
-stack_0SbMe2
 stack_OIgnB_
 stack_TWWX0S
 stack_dyTp5R
@@ -22413,6 +22442,7 @@ switch_NKrv-e
 switches_Xf2YvO
 symbolBackground_CA3Z_c
 symbol_CA3Z_c
+syncOption_thjc4W
 syncedRole_L02B3L
 syncing_ku2ve4
 syntaxAfter_nsjAhz
@@ -22630,6 +22660,7 @@ tagList_6v0VwV
 tagList_BkGrJJ
 tagList_owUmX8
 tagList_tqx5FD
+tagOverflow_tQzOJB
 tagPill_x1LvFB
 tagRoleColor_isqatr
 tagText_VPwPw9
@@ -22658,6 +22689,7 @@ tag_n-4VHm
 tag_nqXfgO
 tag_r0937z
 tag_tAQGQi
+tag_tQzOJB
 tag_uhMkuK
 tagline_CxdTdo
 tagline_LlTAVD
@@ -22676,6 +22708,7 @@ tagsDivider_owUmX8
 tagsIcon_owUmX8
 tagsMenu_E5LDT0
 tagsRow_8_Zg56
+tagsRow_tQzOJB
 tagsRow_tqg020
 tagsRow_vGHcTp
 tagsRow_x1LvFB
@@ -23298,6 +23331,7 @@ tileContainer_uBE_E_
 tileContent_sZfgY6
 tileDefaultSelected_tDLLLe
 tileDefault_tDLLLe
+tileDisabled_tDLLLe
 tileEmpty_qROSAv
 tileEnter_ZECmz7
 tileFallback_uWfwNv
@@ -23437,6 +23471,7 @@ timestamp_j5xNzb
 timestamp_ku1OHH
 timestamp_mdTZdG
 timestamp_okGFmC
+timestamp_tQzOJB
 timestamp_tVJ6Al
 timestamp_tqg020
 timestamp_x01_g7
@@ -24942,6 +24977,7 @@ voiceChannelsUsers_t1P8Sn
 voiceClipThumbnail_DkTKWs
 voiceCount_NuiW-R
 voiceGroup_tQd2a2
+voiceIcon_2XOHUw
 voiceIcon_Bu4Al8
 voiceIcon_FyHA_s
 voiceIcon_f4FLXc
@@ -24950,7 +24986,6 @@ voiceIcon_lQORMF
 voiceIcons_ieJ4Sq
 voiceIcons_lQORMF
 voiceInviteEmbed_tPzYCm
-voiceLabelDisabled_2XOHUw
 voiceLabel_2XOHUw
 voiceLauncherAppCardContainer_LekV6N
 voiceListSearchEmpty_rllCD7
@@ -25139,6 +25174,7 @@ wideBannerLogo_XBXDcd
 wideBannerOrbsHeading_XBXDcd
 wideBannerTextContainer_XBXDcd
 wideBannerWithCTAContentContainer_XBXDcd
+wideParty_00XnQ6
 wideRow_02LA0a
 wideStyle_FNz3hO
 wide_3wogve
@@ -25331,6 +25367,7 @@ wrapperStatic_yOdhm_
 wrapperStyle_vC6mwh
 wrapperVisible_jdr5pz
 wrapperWithHeaderLead_vhuLMo
+wrapperWithoutRail_vhuLMo
 wrapper_-sZhZn
 wrapper_0CIbxS
 wrapper_0EQxEk
@@ -25453,6 +25490,7 @@ wrapper_qZsksx
 wrapper_r1W-NV
 wrapper_rfWwnu
 wrapper_rvDv0o
+wrapper_seLrDE
 wrapper_t2U4kv
 wrapper_twYJsJ
 wrapper_uFkqU2

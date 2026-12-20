@@ -1,10 +1,10 @@
 {
   "canary": {
-    "build": "699610",
-    "classes": 26071,
-    "date": "2026-12-20 12:53 UTC"
+    "build": "699653",
+    "classes": 26119,
+    "date": "2026-12-20 21:56 UTC"
   },
-  "last_check": "2026-12-20 12:53 UTC",
+  "last_check": "2026-12-20 21:56 UTC",
   "stable": {
     "build": "698700",
     "classes": 25629,

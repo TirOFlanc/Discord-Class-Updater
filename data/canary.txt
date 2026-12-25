@@ -363,10 +363,12 @@ activePaneOption_LSN_s0
 activeProgressCircleAnimation_DkHxVl
 activeProgressCircle_DkHxVl
 activeStep_Csz0CI
+activeStop_8AjkuS
 activeSubButtons_Ril4QO
 activeSubButtons_oXfkC0
 activeSubscriptionCTA_eQKtAK
 activeSubscriptionCard_eQKtAK
+activeSwatch_8AjkuS
 activeTagInner_LykhGT
 activeTagSlot_LykhGT
 activeThreadsList_6_wQXw
@@ -905,6 +907,7 @@ archivedRow_LUq4Ut
 archivedScroller_lVdf84
 archivedToggle_7fIz3h
 archived_lVdf84
+area_8AjkuS
 arrowAlignmentMiddle_KWWX2H
 arrowAlignmentTop_KWWX2H
 arrowButton_cvJOaf
@@ -6525,6 +6528,7 @@ copy_wTSIIO
 core_or_5Il
 cornerBadge_sqa4ec
 cornerLoadingSpinner_W6wEGA
+cornerPencil_8AjkuS
 cornerPlay_p87Rny
 corner_uKOSSr
 cosponsorBrandSeparatorWrapper_ZlGN8U
@@ -6842,6 +6846,7 @@ customContainer_jnk11m
 customContainer_kYsWla
 customContent_O41c2-
 customContent_jnk11m
+customEditor_8AjkuS
 customEffectsGrid_oQWonh
 customEmojiLabel_Gl3WZ2
 customEmoji_VaOhS3
@@ -6926,6 +6931,7 @@ darkOverlay_IhyaN_
 darkOverlay_lUEm2A
 darkRing_6C7JFt
 darkThemeGradient_HjAsMI
+darkTone_8AjkuS
 dark_arblTP
 darkenImage_LekV6N
 darkening_X8jAsH
@@ -7336,6 +7342,7 @@ deviceSelect_fqs12Y
 deviceSubLabel_bUNrgk
 diag1_12gY2-
 diag2_12gY2-
+dialog_8AjkuS
 dialog_HsOb2X
 dialog_IM8diO
 dialog_vxox-C
@@ -8173,6 +8180,7 @@ editorShade_kxCM2B
 editorTextArea_LoqBEX
 editor_-dEX_A
 editor_7K5GsB
+editor_8AjkuS
 editor_LuYMto
 editor_SHcSVi
 editor_dbxnkK
@@ -8503,6 +8511,7 @@ emptyCopy_yqbgbe
 emptyDescription_p-On7-
 emptyErrorImage_yqbgbe
 emptyError_VVADeK
+emptyFill_8AjkuS
 emptyForum_8AE1Qq
 emptyGuildUpsell_bNscaX
 emptyGuildUpsell_dCw_12
@@ -10429,6 +10438,7 @@ gradientOverlay_DV7fsY
 gradientPreset_kYsWla
 gradientPreset_yIaH9I
 gradientRoleColorsImage_HKPtMD
+gradientRow_8AjkuS
 gradientSwatch_6C7JFt
 gradientTop_rTsZa_
 gradientUpsellWrapperTier0_HMJaME
@@ -10550,6 +10560,7 @@ grid_2njDLD
 grid_4jTtXM
 grid_5cyhKQ
 grid_7tmNTL
+grid_8AjkuS
 grid_BkGrJJ
 grid_CJ15TW
 grid_EAKysR
@@ -12019,6 +12030,7 @@ hero_ixLXYG
 hero_pDnMjx
 hero_pM2RE8
 hexColorPreview_YWrQKs
+hexField_8AjkuS
 hexInputContainer_YWrQKs
 hexInput_FOCwq3
 hexInput_YWrQKs
@@ -12279,6 +12291,9 @@ hubInfo_dLgLO2
 hub_tbg0LG
 hueBar_uNstBs
 huePointer_qOZw1R
+hueSlider_8AjkuS
+hueThumb_8AjkuS
+hueTrack_8AjkuS
 hue_aD5zqo
 hue_qOZw1R
 hugContents_CJLDJI
@@ -13372,8 +13387,10 @@ inputError_DKL2gp
 inputError_cZux1n
 inputFieldFullWidth_vxox-C
 inputFieldMinute_vxox-C
+inputFieldOpen_8AjkuS
 inputFieldRangeMinute_vxox-C
 inputFieldRange_vxox-C
+inputField_8AjkuS
 inputField_ZFr6bW
 inputField_vxox-C
 inputForm_Q57f4U
@@ -14043,6 +14060,7 @@ largePreview_dbxkAn
 largeSeparator_EpdO4n
 largeSpacing_Onug95
 largeSquareTile_IxwVgM
+largeSwatch_8AjkuS
 large_-BipLp
 large_0u4qn9
 large_2-l3h6
@@ -14287,6 +14305,7 @@ lightThemeNotice_cXmH6r
 lightTheme_Jru8ph
 lightTheme_kSeRZA
 lightTheme_nAU-CT
+lightTone_8AjkuS
 lightTrialColorThemesBackground_A7cGXu
 lightTwo_TLgD1o
 lightWhite_IXpFcz
@@ -15788,6 +15807,7 @@ multiFile_NQAo10
 multiLine_bUNrgk
 multiMonth_02T8vR
 multiPIPMode_t1zeBE
+multiRowStopBar_8AjkuS
 multiSelect_vWC4bk
 multi_tPOZtk
 multi_uFkqU2
@@ -17120,6 +17140,7 @@ panelContent__7FRTA
 panelContent_fzU3RU
 panelContent_hw76D7
 panelContent_ixLXYG
+panelDivider_8AjkuS
 panelExpanded_nVRdhK
 panelFadeBottom_nVRdhK
 panelFadeTop_nVRdhK
@@ -17155,6 +17176,7 @@ panel_1oVKG1
 panel_5gwPwi
 panel_6Qyk_q
 panel_6ew4r1
+panel_8AjkuS
 panel_8eCwJY
 panel_BfN7RR
 panel_DlQpER
@@ -17944,6 +17966,7 @@ popoverRoot_81IzEA
 popover_09oJNZ
 popover_55he1P
 popover_81IzEA
+popover_8AjkuS
 popover_DpHsW6
 popover_KloQyj
 popover_d8EjQE
@@ -19157,6 +19180,8 @@ recentAvatar_YTrnZP
 recentAvatarsHeader_YTrnZP
 recentChannelsMenuHeader_NNQ_IR
 recentChannelsMenu_NNQ_IR
+recentColors_8AjkuS
+recentEmpty_8AjkuS
 recentUploadsContainer_ke_0G5
 recentUploadsGrid_ke_0G5
 recentUploadsLoading_ke_0G5
@@ -20575,8 +20600,11 @@ secondary_C9-Bm6
 secondary_F7qvhY
 secondary_nJgowo
 seconds_u6I9zX
-secretRowInfo_mpFQHm
-secretRow_mpFQHm
+secretField_mpFQHm
+secretHeader_mpFQHm
+secretInputRow_mpFQHm
+secretMenuTrigger_mpFQHm
+secretSaved_mpFQHm
 secret_uV72M-
 secretsCopyInfo_6O2-k2
 secretsCopyList_6O2-k2
@@ -21411,6 +21439,7 @@ singleLineContainer_5Hv024
 singleLine_hVh8FI
 singleList_3LY43W
 singleMessage_0JZW4Z
+singleRowStopBar_8AjkuS
 singleRow_kYsWla
 singleSelectOption_bUNrgk
 singleSelectOption_vWC4bk
@@ -22525,10 +22554,14 @@ stop3_p22bPt
 stop4_p22bPt
 stop5_p22bPt
 stopAnimation_3H5mjG
+stopBarWithActions_8AjkuS
+stopBar_8AjkuS
+stopHandle_8AjkuS
 stopLabel_cO774m
 stopStreamForeground_7NOr2f
 stopStreamIcon_7NOr2f
 stop_2kXYLF
+stop_8AjkuS
 stopsGrid_cO774m
 stops_2kXYLF
 storeActive_OrDBUj
@@ -22968,10 +23001,13 @@ swatchButton_IYc4c2
 swatchButton_Z2TFt5
 swatchContainer_dolXFt
 swatchDescription_Rd3e-7
+swatchFill_8AjkuS
 swatchGraphic_IYc4c2
 swatchIcon_dolXFt
 swatchInner_Z2TFt5
 swatchOuter_Z2TFt5
+swatchPicker_8AjkuS
+swatch_8AjkuS
 swatch_8hX00r
 swatch_8kgd8A
 swatch_LR1wdy
@@ -23720,6 +23756,7 @@ thumbFrame_PupK8L
 thumbIcon_a7hhRZ
 thumbIcon_x01_g7
 thumb_-xPNlI
+thumb_8AjkuS
 thumb_8qMUr2
 thumb_9AraPt
 thumb_dXbb7s
@@ -24745,14 +24782,18 @@ trialRecipientRowDisplayName_rLQTGL
 trialRecipientRow_rLQTGL
 trialRefreshHeader_QF5mJe
 triggerButton_MdUQoo
+triggerChevron_8AjkuS
 triggerContainer_DpUkVj
 triggerContent_GNlW7Y
 triggerCounterContainer_DpUkVj
 triggerHeader_DpUkVj
 triggerMainContainer_DpUkVj
 triggerSettingsContainer_DpUkVj
+triggerSwatch_8AjkuS
+triggerText_8AjkuS
 triggerText_RVxc7y
 trigger_5C8xF6
+trigger_8AjkuS
 trigger_GNlW7Y
 trigger_GZw1kc
 trigger_LR1wdy

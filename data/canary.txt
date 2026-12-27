@@ -1088,6 +1088,8 @@ attachmentBadge_at3iY4
 attachmentChipBody_RIbQ1J
 attachmentChipButton_RIbQ1J
 attachmentChipCompact_RIbQ1J
+attachmentChipInteractive_RIbQ1J
+attachmentChipTrigger_RIbQ1J
 attachmentChip_RIbQ1J
 attachmentContainer_0_7_Rr
 attachmentContainer_oITdBA

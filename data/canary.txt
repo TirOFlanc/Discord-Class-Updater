@@ -1285,6 +1285,7 @@ avatarIconContainer_nao4GF
 avatarIconOverlay_7FtMGA
 avatarIconRed_7FtMGA
 avatarIcon_ruBjhS
+avatarItem_bHhJGl
 avatarLarge_YUoOxm
 avatarLarge_ks3kJR
 avatarList_w4YFlK
@@ -16915,7 +16916,6 @@ overflowable_GWwbVP
 overflowing_ixLXYG
 overlapWarningContent_lVGlUj
 overlap_YUoOxm
-overlapped_bHhJGl
 overlappingBorder_JIpOwA
 overlay-primary_F7qvhY
 overlay-secondary_F7qvhY

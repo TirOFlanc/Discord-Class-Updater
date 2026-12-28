@@ -1286,12 +1286,14 @@ avatarIconOverlay_7FtMGA
 avatarIconRed_7FtMGA
 avatarIcon_ruBjhS
 avatarItem_bHhJGl
+avatarItem_iTjAU7
 avatarLarge_YUoOxm
 avatarLarge_ks3kJR
 avatarList_w4YFlK
 avatarMasked_1n_2Do
 avatarMasked_ks3kJR
 avatarOverflow_f4FLXc
+avatarOverlapped_iTjAU7
 avatarOverlay_91pKqa
 avatarPairContainer_W7mUFH
 avatarPair_W7mUFH
@@ -1437,6 +1439,7 @@ avatars_NbMTpy
 avatars_PupK8L
 avatars_TpS9Es
 avatars_fWPGCD
+avatars_iTjAU7
 avatars_o4eL8l
 avatars_pEFV0i
 awaitingAuthenticationStep_l5U4US
@@ -1920,11 +1923,13 @@ bar_bWT6VE
 bar_cFsFXP
 bar_ctJI0k
 bar_dm1lsC
+bar_iTjAU7
 bar_iar92T
 bar_lY3hud
 bar_oJAkDB
 bar_p3RiOL
 bar_t1P8Sn
+bar_tAD8cM
 bar_tm_LPc
 bar_wfmW80
 bar_y_AarU
@@ -4485,6 +4490,7 @@ closeButton_g73Xad
 closeButton_gm2kSr
 closeButton_gncONC
 closeButton_hzb1TJ
+closeButton_iTjAU7
 closeButton_iXc8Nc
 closeButton_idf9mq
 closeButton_kxCM2B
@@ -4627,16 +4633,21 @@ code_sBdlOA
 code_sf7_MP
 col2_XBXDcd
 col_oQWonh
+collaboratorChatSection_dyTp5R
 collaborators_dJj03r
 collapsablePaneHeader_C5I5rf
 collapsablePane_C5I5rf
+collapseAttachedBelow_iTjAU7
 collapseBodyGap_z264eY
 collapseButton_-DYsIl
 collapseButton_EpdO4n
 collapseButton_tqx5FD
+collapseClosing_iTjAU7
 collapseIcon_rmCN9_
 collapseInner_LykhGT
+collapseOpen_iTjAU7
 collapse_LykhGT
+collapse_iTjAU7
 collapseable_DKMuWq
 collapseable_EWrVB9
 collapseable_csWy6G
@@ -4941,9 +4952,11 @@ composerHighlight_CQ1SDL
 composerHintOverlay_CQ1SDL
 composerHintText_CQ1SDL
 composerHintTyped_CQ1SDL
+composerInputWrap_CQ1SDL
 composerInput_CQ1SDL
 composerPlusButton_CQ1SDL
 composerPlusIcon_CQ1SDL
+composerPrefixPill_CQ1SDL
 composerRow_CQ1SDL
 composerSend_CQ1SDL
 composerSlot_ElNoP4
@@ -6453,6 +6466,7 @@ controls_PkSv2u
 controls_RzdgJr
 controls_UWRh5Q
 controls_dfLAdA
+controls_iTjAU7
 controls_lY3hud
 controls_owUmX8
 controls_pFuVlX
@@ -6522,6 +6536,7 @@ copy_XsJs9t
 copy_YuplL1
 copy__B28cF
 copy_e_iYKy
+copy_iTjAU7
 copy_jRrOR4
 copy_jZ6fSl
 copy_j_GpRq
@@ -9944,7 +9959,6 @@ frameContent_vwokdZ
 frameEnter_vwokdZ
 frameGridItem_EVjahG
 frameHidden_vwokdZ
-frameLens_SX_Cl2
 frameLoading_tPOZtk
 frameOutline_f4VuTX
 framePresetItem_EVjahG
@@ -13367,6 +13381,7 @@ inner_YynJNY
 inner_ZjcCyW
 inner_d8EjQE
 inner_gjsCOP
+inner_iTjAU7
 inner_isqatr
 inner_jMz1Ee
 inner_jn4e52
@@ -14258,7 +14273,6 @@ legend_oN4GaH
 legend_wfmW80
 legibilityGradient_Vp8y6R
 legibilityGradient_ZzrVHV
-lensChrome_SX_Cl2
 lens_VZF5S0
 levelContainer_o7nzA2
 levelDownIcon__zrNpV
@@ -15788,6 +15802,7 @@ moreUsers_m-EqeQ
 more_AdrBHW
 more_bHhJGl
 more_fgRQ5j
+more_iTjAU7
 more_uP9HND
 more_zjGJlN
 mosaicItemContent_BwHv05
@@ -20519,6 +20534,7 @@ searchFilter_tknKcK
 searchFloating_AV6l5m
 searchFloating_B1ffsk
 searchGroup_LykhGT
+searchHeaderChildren_S4eA6_
 searchHeaderContainer_JVBo8P
 searchHeaderWithSubtitle_DAJqRF
 searchHeader_DAJqRF
@@ -20548,6 +20564,7 @@ searchResult_N3Anbl
 searchResultsHeader_67Xl1N
 searchResultsHeader_hFJ_PX
 searchResultsWrap_QHVbp3
+searchResults_S4eA6_
 searchRowLabel_TCJuwN
 searchSubtitle_lSEuuI
 searchSuggestion_bNscaX
@@ -20560,6 +20577,7 @@ search_55he1P
 search_9nNLk-
 search_B1ffsk
 search_DP5Vr3
+search_S4eA6_
 search_ScKeEP
 search_W0dPG2
 search_WUNyoe

@@ -828,6 +828,7 @@ appIcon_n-XI9_
 appIcon_ud2t7e
 appIcon_yzIZMq
 appIcon_zEJODa
+appIdentity_SX_Cl2
 appIn__xBAiH
 appIn_jh4URK
 appInfo_UYsof2
@@ -4447,7 +4448,6 @@ clockIcon_u8EsgA
 clockUnits_e_iYKy
 clock_e_iYKy
 closeAction_ebzPvR
-closeBadge_SX_Cl2
 closeBadge_zP64Qk
 closeBar_ixLXYG
 closeBtn_1FzWi5
@@ -12324,7 +12324,6 @@ hoverable_neq5ug
 hovered_0_7_Rr
 hovered_Dq3ch1
 hovered_HjAsMI
-hovered_SX_Cl2
 hovered_UGbKo5
 hovered_ZjcCyW
 hovered__o8_Xq
@@ -16987,11 +16986,11 @@ overlayBackgroundNux__8UT32
 overlayBackground_APCwFf
 overlayBackground_T3Ot2R
 overlayBadge_RBVWdO
-overlayBadge_SX_Cl2
 overlayBanner_tvT5v-
 overlayBottom_7NOr2f
 overlayButtonContainer_7NOr2f
 overlayButton_7NOr2f
+overlayButton_SX_Cl2
 overlayContainer_06M6oI
 overlayContainer_7NOr2f
 overlayContainer_PaSpLC
@@ -17059,6 +17058,7 @@ overlay_JHO5jQ
 overlay_Lb4UkJ
 overlay_P1YEjQ
 overlay_PupK8L
+overlay_SX_Cl2
 overlay_SlQp4P
 overlay_T3Ot2R
 overlay_WRLIGC
@@ -23189,6 +23189,7 @@ tabContainer_I4ubrz
 tabContainer_L3EMza
 tabContent_UYsof2
 tabDisabled_GBvv4I
+tabDragging_l7oXIt
 tabEntering_ve0N80
 tabHoverGradient_zln_tS
 tabIcon_l7oXIt
@@ -23296,6 +23297,7 @@ table_twYJsJ
 table_wQNMVz
 table_wQgDYn
 tabsContainer_zjGJlN
+tabsReordering_l7oXIt
 tabs_3SsYXF
 tabs_AdrBHW
 tabs_GBvv4I
@@ -24634,10 +24636,12 @@ tooltip_t3sUMN
 tooltip_v4SB-o
 tooltip_yLJWMA
 toon_or4Hj-
+topActions_SX_Cl2
 topActions_gjSLrr
 topBackdropHidden_gjSLrr
 topBackdrop_gjSLrr
 topBar_QGyCSa
+topBar_SX_Cl2
 topBar_aUm9qh
 topBar_pU9D6x
 topBorderRadius_02LA0a
@@ -25992,7 +25996,6 @@ windowIcon_to_yJ1TRg
 windowIcon_ts_yJ1TRg
 windowIcon_yJ1TRg
 window_SRoosE
-window_SX_Cl2
 windows_I5zE-O
 windows_INrZ8n
 winnerFlare_i8iX4X

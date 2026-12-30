@@ -1136,6 +1136,7 @@ attributionBannerContainer_no5ycK
 attributionBannerContainer_tyrcky
 attributionBannerContentApplicationHome_tyrcky
 attribution_T-ROCo
+attribution_ZbFOMY
 attribution_d6Z3Ps
 attribution_djJpbL
 audienceAvatar_UWRh5Q
@@ -4969,6 +4970,7 @@ componentPreview_dolXFt
 componentPreviews_dolXFt
 component_SDKAY7
 components_asMCHe
+composerActionsFlush_CQ1SDL
 composerActions_CQ1SDL
 composerAttachButton_CQ1SDL
 composerAttachments_CQ1SDL
@@ -4990,6 +4992,7 @@ composerRow_CQ1SDL
 composerSend_CQ1SDL
 composerSlot_ElNoP4
 composerStopButton_CQ1SDL
+composerStopSlot_CQ1SDL
 composerTrailingSlotButton_CQ1SDL
 composer_08xPzs
 composer_55he1P
@@ -6573,6 +6576,7 @@ copy_iTjAU7
 copy_jRrOR4
 copy_jZ6fSl
 copy_j_GpRq
+copy_kU31IU
 copy_n-yNGx
 copy_r2yyzy
 copy_wTSIIO
@@ -6736,22 +6740,19 @@ createSticker_URLnu-
 createThreadButton_rE8-46
 createTierButton_HJQrQL
 createTierIcon_HJQrQL
+creatorAvatar_SvaDzG
 creatorBenefitCard_oGqn3i
 creatorBenefitsContainer_oGqn3i
-creatorClip_ZbFOMY
+creatorGroupClickable_SvaDzG
+creatorGroup_SvaDzG
 creatorGuildCarousel_Mio23b
-creatorLine_ZbFOMY
-creatorLines_djJpbL
-creatorLink_ZbFOMY
-creatorNameLink_ZbFOMY
-creatorNameText_djJpbL
-creatorName_djJpbL
+creatorNameEllipsis_SvaDzG
+creatorNameText_SvaDzG
+creatorName_SvaDzG
 creatorPortalText_O3seBx
 creatorRow_OjQA3T
-creatorTrigger_OjQA3T
 creator_6_68tM
 creator_R7QFNr
-creator_ZbFOMY
 creator_dUw4ZS
 creator_gBge6h
 credential_wFjNPM
@@ -9722,7 +9723,6 @@ footerEndItem_LykhGT
 footerEnd_LykhGT
 footerFilters_b0Gizz
 footerGap_BOOBu-
-footerGlow_gBge6h
 footerGradient_UGbKo5
 footerHeader_oEOllb
 footerIcon_AqLaeB
@@ -10418,7 +10418,6 @@ glowGradient_LykhGT
 glowImageThinking_-FR8F3
 glowImage_-FR8F3
 glowImage_uWfwNv
-glowLayerIntro_-FR8F3
 glowLayer_-FR8F3
 glowLift_Onlfe1
 glowMask_exL2K9
@@ -10434,6 +10433,7 @@ glow_VJxm5P
 glow_YynJNY
 glow_ctJI0k
 glow_hjotnx
+glow_kU31IU
 glow_tPzYCm
 glow_tm_LPc
 glow_uWfwNv
@@ -12811,6 +12811,7 @@ icon_jh4URK
 icon_jqZBm0
 icon_kLiT4t
 icon_kSeRZA
+icon_kU31IU
 icon_kUYmc2
 icon_kZsfZm
 icon_kgeBdh
@@ -14064,6 +14065,7 @@ label_PiyhYP
 label_Q6iJsn
 label_R-K6-V
 label_SkDWjH
+label_SvaDzG
 label_T5oZpC
 label_Us_HOb
 label_VhFsFg
@@ -15681,7 +15683,6 @@ modalBody_hFq1lM
 modalBody_mB82WD
 modalBody_tWsxHy
 modalButtons_e3bXMB
-modalCard_gBge6h
 modalCloseButton_J_nCoJ
 modalCloseButton_JpYQ9G
 modalCloseButton_OmxG5b
@@ -16906,7 +16907,7 @@ organization_VYUDYN
 originIcon_4aSOFi
 originIcon_4dy_KE
 originalAmount_CuPXAO
-originalCreator_djJpbL
+originalCreator_SvaDzG
 originalLink_W6wEGA
 originalMessageAuthorAndContent_RiVzCj
 originalMessageAuthorAvatar_RiVzCj
@@ -18067,6 +18068,7 @@ popover_8AjkuS
 popover_DpHsW6
 popover_KloQyj
 popover_d8EjQE
+popover_kU31IU
 popover_oWBF11
 popover_uQ8tbE
 popover_vxox-C
@@ -20214,6 +20216,7 @@ row_Rt1dwn
 row_SIHoDm
 row_SZQ7pF
 row_SbUIMr
+row_SvaDzG
 row_TcnI_v
 row_U7i7gh
 row_URLnu-
@@ -24939,6 +24942,7 @@ trigger_cTa2-7
 trigger_dZk0bh
 trigger_dyTp5R
 trigger_grK-Uf
+trigger_kU31IU
 trigger_vNURip
 trigger_yG16Pr
 trinketAnimationContainer_HXbzaB

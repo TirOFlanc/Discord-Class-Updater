@@ -219,6 +219,7 @@ actionRow_FowdXv
 actionRow_SCUVCW
 actionRow_TfLD5L
 actionRuleListContainer_mQktSJ
+actionSection_1a2dfO
 actionSection_SpSKQU
 actionSection_w4YFlK
 actionTextContainer_0xIELG
@@ -494,6 +495,7 @@ activity_-Qo_u9
 activity_-dEX_A
 activity_vY_q7s
 activity_z80jtY
+adaptNote_1a2dfO
 adapterChartRow_QbZ2-g
 adapterName_QbZ2-g
 addActionButton_XH4OpX
@@ -773,6 +775,7 @@ answersContainer_hdMKHE
 appArch_C_Rpm7
 appAsidePanelWrapper_YRXZu0
 appAvatarV2_-8GDCL
+appBody_OPqq5M
 appButton_EjFwfh
 appButton_ji4NCv
 appCategory_T6XJeD
@@ -798,6 +801,7 @@ appDetails_LekV6N
 appDetails_ZlNLGi
 appGrid_NIUjob
 appGuildName_jh4URK
+appHeader_OPqq5M
 appHeader_T6XJeD
 appIconContainer_1y_Jb1
 appIconMask_Xv8aJa
@@ -826,6 +830,8 @@ appIcon_n-XI9_
 appIcon_ud2t7e
 appIcon_yzIZMq
 appIcon_zEJODa
+appIdentityText_1a2dfO
+appIdentity_1a2dfO
 appIdentity_SX_Cl2
 appIn__xBAiH
 appIn_jh4URK
@@ -1227,9 +1233,6 @@ autoModerationBlockMessage_LajYMK
 autoModerationRule_LajYMK
 autoPointerEvents_nL08_v
 autoThresholdSlider_d-Ihb0
-autoUpdatesLabel_1a2dfO
-autoUpdatesSwitch_1a2dfO
-autoUpdates_1a2dfO
 auto_JFqgFB
 auto_Wo6Fk5
 auto_tqapBM
@@ -1326,6 +1329,7 @@ avatarSmall_YUoOxm
 avatarSmall_ks3kJR
 avatarSpeakingOutline_ieJ4Sq
 avatarStack_Ag-7tW
+avatarStack_OPqq5M
 avatarStack_XpIUHy
 avatarTile_wMDXyg
 avatarUploadButton_u8DvbQ
@@ -2485,6 +2489,7 @@ branchRail_lQmb3C
 branch_lQmb3C
 branches_lQmb3C
 brandHeader_7fIz3h
+brandIcon_OPqq5M
 brandRefreshSection_yZ_lS-
 brandRefresh_A7cPID
 brandRefresh_yZ_lS-
@@ -2492,6 +2497,7 @@ brandShine_EHx6SK
 brand_6zZYhF
 brand_7fIz3h
 brand_GB6rv4
+brand_aUm9qh
 brand_oevdhO
 breadcrumbActive_DOXz-7
 breadcrumbAnchor_b0Gizz
@@ -2566,6 +2572,7 @@ bulkBanProgressFill_wQNMVz
 bulkBanProgressTrack_wQNMVz
 bulletContainer_210Dgr
 bulletIcon_210Dgr
+bulletIcon_OPqq5M
 bulletImage_T5FGY3
 bulletItem_QfbIsb
 bulletItem_T5FGY3
@@ -2580,11 +2587,13 @@ bulletWarning_PaxA8v
 bullet_-PxvD_
 bullet_88G_dS
 bullet_DvUIKH
+bullet_OPqq5M
 bullet_PaxA8v
 bullet_SOY5H6
 bullet_fXYEi6
 bullet_x1LvFB
 bullet_yRVHqK
+bullets_OPqq5M
 bullets_QfbIsb
 bumpBox_Na9MuQ
 bumpTiltLeft_uKEKOI
@@ -2915,12 +2924,15 @@ calendarButton_vxox-C
 calendarContainer_K-iqS8
 calendarContainer_b0Gizz
 calendarContainer_tafmhI
+calendarDayActive_OPqq5M
+calendarDay_OPqq5M
 calendarDoor_b0Gizz
 calendarGrid_02T8vR
 calendarGrid_b0Gizz
 calendarHeader_02T8vR
 calendarPicker_7yAVe6
 calendarTile_b0Gizz
+calendarWeek_OPqq5M
 calendar_02T8vR
 calendar_K-iqS8
 calendar_cbVzxY
@@ -3189,6 +3201,7 @@ cardSmall_RGwqSL
 cardSmall_hYPoP0
 cardSpin_y6j2fV
 cardStack_dCcwgH
+cardStacked_ad8ori
 cardStateIcon_a4dZSO
 cardSuccess_qCN-Ri
 cardSwitch_OjQA3T
@@ -3218,6 +3231,7 @@ card_00XnQ6
 card_03X6FT
 card_1EwyfJ
 card_1U9V53
+card_1a2dfO
 card_1nVkKR
 card_25jwsA
 card_2D_9Ek
@@ -3264,6 +3278,7 @@ card_LykhGT
 card_M2WrKU
 card_MGYftn
 card_NOlkhE
+card_OPqq5M
 card_OQEDys
 card_OjQA3T
 card_Oyz7Y6
@@ -3298,6 +3313,7 @@ card__wH91U
 card_aKCmn8
 card_aOF6YT
 card_aW7QJp
+card_ad8ori
 card_b-ZS9X
 card_bcgTHb
 card_c_ash1
@@ -3974,6 +3990,7 @@ checkInIcon_LykhGT
 checkInText_LykhGT
 checkIn_LykhGT
 checkMark_u6I9zX
+checkRow_OPqq5M
 checkStroke_vTUVyc
 check_DP5Vr3
 check_K_s4Bv
@@ -3981,6 +3998,7 @@ check_M3qk4j
 check_NKrv-e
 check_SkDWjH
 check_u6I9zX
+checkboxChecked_OPqq5M
 checkboxCircle_yLJWMA
 checkboxContainerMuted_Onug95
 checkboxContainer_M3qk4j
@@ -3990,6 +4008,7 @@ checkboxContainer_vXFZs9
 checkboxContainer_yMBRc9
 checkboxDisabled_8b5Lkq
 checkboxDisplay_JpYQ9G
+checkboxEmpty_OPqq5M
 checkboxGroup_Onug95
 checkboxIcon_JpYQ9G
 checkboxIndicator_vTUVyc
@@ -4038,6 +4057,7 @@ checklistText_4RYWy2
 checklist_BFckb0
 checklist_LGtXhG
 checklist_LpNLOM
+checklist_OPqq5M
 checkmarkCircle_IhyaN_
 checkmarkHover_a4dZSO
 checkmarkIcon_02LA0a
@@ -4075,6 +4095,7 @@ chevron_CyNZlU
 chevron_GNlW7Y
 chevron_JdKbWi
 chevron_RVxc7y
+chevron_SkDWjH
 chevron_T5oZpC
 chevron_UWowfY
 chevron_UpFw5t
@@ -4469,6 +4490,7 @@ closeButtonSlot_ro3Uxe
 closeButtonSolid_e76OBR
 closeButtonWrapper_0jpYct
 closeButton_0jpYct
+closeButton_1a2dfO
 closeButton_3h-1-Q
 closeButton_5tvYxx
 closeButton_6g5Jai
@@ -4949,6 +4971,7 @@ comparisonBadgeInfo_RXxYOV
 comparisonDetailHeader_RXxYOV
 comparisonDetailPanel_RXxYOV
 comparison_dM3t6a
+completeOverlay_R7QFNr
 completedContent_YvNkVz
 completedModalContent_1FzWi5
 completedOverlay_LZZfDI
@@ -7151,7 +7174,6 @@ description_-0DUCg
 description_-6JdM0
 description_-MQQPo
 description_-weL8h
-description_08xPzs
 description_0SicsV
 description_14qEft
 description_3kXUvP
@@ -7275,6 +7297,7 @@ desktop_3zSH5d
 desktop_Vt9KVO
 destinationControls_7K5GsB
 destinationIcon__M7qrc
+destinationRow_1a2dfO
 destinationRow_R-K6-V
 destinationRow_dhbHaH
 destinationRow_yW5Dvc
@@ -7349,6 +7372,7 @@ details_LykhGT
 details_M5fVqw
 details_NLtuwI
 details_NgozOX
+details_OPqq5M
 details_QrLb7B
 details_R7QFNr
 details_RGwqSL
@@ -7723,7 +7747,6 @@ dividerWithText_X-fXQu
 divider_-8GDCL
 divider_-94tyB
 divider_-uIKIT
-divider_08xPzs
 divider_0fmckH
 divider_1X7XDm
 divider_1oVKG1
@@ -7767,6 +7790,7 @@ divider_JG2DGL
 divider_Jr2nWU
 divider_K3du_B
 divider_KBtu3r
+divider_KUyZhJ
 divider_KVIPhV
 divider_LajYMK
 divider_Lh6jXA
@@ -9013,9 +9037,13 @@ eventContainer_5RxyqA
 eventDescription_5RxyqA
 eventDescription_tDgX5x
 eventDivider_5RxyqA
+eventDotSpacer_OPqq5M
+eventDot_OPqq5M
 eventInfoContainer_5RxyqA
 eventInfoStatusContainer_dUw4ZS
 eventInfo_CvE7jz
+eventInfo_OPqq5M
+eventList_OPqq5M
 eventLocationRow_5RxyqA
 eventLocationText_5RxyqA
 eventNameClickable_hVh8FI
@@ -9027,6 +9055,7 @@ eventPrompt_YMXX4L
 eventPrompt_m5zWGJ
 eventPromptsContainer_9bvEB0
 eventPrompts_Z_HbQM
+eventRow_OPqq5M
 eventSchedule_4__wLb
 eventStatusContainer_2SWORW
 eventStatusLabel_2SWORW
@@ -9757,6 +9786,7 @@ footerSeparator__KoJTP
 footerSpacer_cakDOb
 footerSpacing_IRnLy8
 footerSpacing_yZ_lS-
+footerSplit_1a2dfO
 footerStartWithBack_dJk4eQ
 footerStart_dJk4eQ
 footerSupportedPlatformIconContainer_LlTAVD
@@ -9780,6 +9810,7 @@ footerWithCheckbox_COIWNl
 footerWithDivider_Hbqlj0
 footer_-8GDCL
 footer_14qEft
+footer_1a2dfO
 footer_3XOBE8
 footer_3emZAO
 footer_3h-1-Q
@@ -10189,8 +10220,10 @@ gameInviteMain_SOY5H6
 gameInvitePost_SOY5H6
 gameInvitesHeaderContainer_BkGrJJ
 gameInvitesList_BkGrJJ
+gameItem_OPqq5M
 gameLink_2njDLD
 gameList_OjQA3T
+gameMeta_OPqq5M
 gameNameClickable_UQqFnR
 gameNameContainer_Yg_nqe
 gameNameGroup_fWPGCD
@@ -10229,6 +10262,11 @@ gameStackHover_Ly3Qke
 gameStack_Ly3Qke
 gameState_Bu4Al8
 gameTag_OjQA3T
+gameThumbCritical_OPqq5M
+gameThumbInfo_OPqq5M
+gameThumbPositive_OPqq5M
+gameThumbWarning_OPqq5M
+gameThumb_OPqq5M
 gameTileImg_-hEsUl
 gameTile_-hEsUl
 gameTile_9jC23S
@@ -10507,6 +10545,7 @@ gradientWrapperTier2_xcDWbx
 gradientWrapper_FNz3hO
 gradient_-6JdM0
 gradient_08xPzs
+gradient_1a2dfO
 gradient_1i8KgA
 gradient_2i8Bfm
 gradient_6govNl
@@ -12040,6 +12079,7 @@ heroContent_3tF3Yo
 heroCoverArtImg_3tF3Yo
 heroCoverArt_3tF3Yo
 heroCurrentImage_67wC2_
+heroDescription_08xPzs
 heroDetails_3tF3Yo
 heroDetails_gVbU0s
 heroExpand_LykhGT
@@ -12770,6 +12810,7 @@ icon_aJHRQn
 icon_aLbNpL
 icon_aUV4Th
 icon_aZNHV9
+icon_ad8ori
 icon_bLMKT5
 icon_bYuL-p
 icon_buf7nK
@@ -13304,7 +13345,6 @@ infoWrapper_VsfshF
 infoWrapper_fWFIWa
 infoWrapper_o7iJXS
 info_0v8Ae1
-info_1a2dfO
 info_2XOHUw
 info_3tNs0W
 info_6CcrZ9
@@ -13357,6 +13397,7 @@ inlineImageMedia_XFAI1O
 inlineImage_XFAI1O
 inlineMediaEmbed_XyW1ZT
 inlinePlayer_zP64Qk
+inlineRow_OPqq5M
 inlineStrikethroughPrice_LDGylj
 inlineSuggestions_yqbgbe
 inlineSwitch_JssJMN
@@ -13832,6 +13873,7 @@ item_YIHpnz
 item__CbH-G
 item__o8_Xq
 item_aJHRQn
+item_ad8ori
 item_c0CVi2
 item_fBqsWL
 item_jqZBm0
@@ -14095,7 +14137,6 @@ label_uH52YQ
 label_v5Fadn
 label_vDbele
 label_vTUVyc
-label_voyE7A
 label_wiEu5Q
 label_yW5Dvc
 label_zD7Xoh
@@ -14682,6 +14723,7 @@ liveDotEnded_3SsYXF
 liveDotEnded_Ff_24N
 liveDot_3SsYXF
 liveDot_Ff_24N
+liveDot_OPqq5M
 liveEventEndTime_2SWORW
 liveIndicator_7NOr2f
 liveIndicator_DKsPd0
@@ -14730,6 +14772,7 @@ loadingBody_-9CJCW
 loadingCard-0_BkGrJJ
 loadingCard-1_BkGrJJ
 loadingCard-2_BkGrJJ
+loadingCardComplete_R7QFNr
 loadingCard_BkGrJJ
 loadingCard_R7QFNr
 loadingContainer_1TNd4r
@@ -14755,6 +14798,10 @@ loadingDescription_mVuBLJ
 loadingFeaturePanelRecomendations_sKmXSu
 loadingHeader_o-oxSF
 loadingHeader_yqbgbe
+loadingIconComplete_R7QFNr
+loadingIconFloat_R7QFNr
+loadingIconHalo_R7QFNr
+loadingIconWrap_R7QFNr
 loadingImageHorizontal_mVuBLJ
 loadingImage_mVuBLJ
 loadingIndicator_1399Om
@@ -17017,6 +17064,7 @@ overlayBackground_APCwFf
 overlayBackground_T3Ot2R
 overlayBadge_RBVWdO
 overlayBanner_tvT5v-
+overlayBg_OPqq5M
 overlayBottom_7NOr2f
 overlayButtonContainer_7NOr2f
 overlayButton_7NOr2f
@@ -17035,6 +17083,7 @@ overlayGradient_fWPGCD
 overlayGuildIcon_tvT5v-
 overlayHeader_fWPGCD
 overlayHoverOrFocus_pN_Oce
+overlayHudCard_OPqq5M
 overlayIconPrimaryColor_HhFoZE
 overlayIconSecondaryColor_HhFoZE
 overlayIcon_EAKysR
@@ -17055,6 +17104,8 @@ overlayMountPx_T3Ot2R
 overlayPadding_7Ja8p1
 overlayPrimary_CX9wot
 overlayRoot_1HiOnx
+overlayScene_OPqq5M
+overlayScrim_OPqq5M
 overlaySecondary_0XT54_
 overlaySecondary_CX9wot
 overlaySettingsNux_pz9Ex4
@@ -17616,6 +17667,7 @@ persistentTopNav_WtnPzl
 personCountCell_E9Mul6
 personCountIcon_E9Mul6
 person_YEKbw3
+personalBody_OPqq5M
 personalIcon_SkDWjH
 personalizedEmoji_o6yNAQ
 petite_zwiT-r
@@ -17689,6 +17741,7 @@ pill_Eim06w
 pill_Goax4j
 pill_KUkQ06
 pill_KUyZhJ
+pill_OPqq5M
 pill_QDCvh-
 pill_SkDWjH
 pill_XZfC2c
@@ -18094,6 +18147,7 @@ positionLayer_dyDYQj
 positionedContainer_ysO7Gy
 positionedLayer_1399Om
 positioner_0n9jnU
+positiveIcon_OPqq5M
 postBody_x1LvFB
 postCreationTimestamp_d5S8Xh
 postCreationTimestamp_x1LvFB
@@ -18639,6 +18693,7 @@ profileContentColumns_s3DB6Y
 profileContentInner_s3DB6Y
 profileContentOuter_s3DB6Y
 profileContent_iar92T
+profileCover_OPqq5M
 profileCustomizationSection_Of7Y-V
 profileCustomizationTab_iVwosX
 profileEffectBackground_MSDRWg
@@ -18674,9 +18729,12 @@ profileFrame_BThP8L
 profileFrame_Gi8li2
 profileFrame_mwdTRW
 profileFrame_v8co33
+profileGrid_OPqq5M
 profileHeaderBannerContainer_s3DB6Y
 profileHeader_iar92T
 profileHeader_s3DB6Y
+profileHeroCopy_OPqq5M
+profileHero_OPqq5M
 profileNameTagUsername_o6yNAQ
 profileNameTag_o6yNAQ
 profileName_TcSroI
@@ -18705,6 +18763,7 @@ profileUserInfoTier1_o6yNAQ
 profileUserInfo_o6yNAQ
 profileViewDisabled_9clQ_c
 profileWidgetCover_R0hw0B
+profileWidget_OPqq5M
 profile_37eplx
 profile_5G-eaS
 profile_bWP3Je
@@ -18838,12 +18897,14 @@ projectIcon_krOYhC
 projectMainFallback_gxtY1y
 projectName_6IM8hR
 projectPicker_7K5GsB
+projectSection_RKZKkU
 projectSections_08xPzs
 projectThreadSidebarRow_7fIz3h
 projectTitle_RKZKkU
 projectUnavailable_gxtY1y
 project_tBL6uT
 projectsFetchState_08xPzs
+projectsList_9nNLk-
 projects_9nNLk-
 promoCardAssetContainer_5cFAmt
 promoCardAssetImageLockedRounded_5cFAmt
@@ -20321,6 +20382,7 @@ rows_aRc7Se
 rows_cOENUr
 rows_d7pfz2
 rows_dCcwgH
+rows_fBqsWL
 rows_g-OkTl
 rows_gDsIR4
 rows_grK-Uf
@@ -20404,6 +20466,8 @@ scaledSkuPreview_Gi8li2
 scaledSkuPreview_PJ8wak
 scaledSkuPreview_mwdTRW
 sceneCapture_KOkKTK
+sceneWrap_OPqq5M
+scene_OPqq5M
 scene_ORxRVO
 scheduleEnabledSwitchWrapper_ohgnNv
 scheduledMessageBarLabel_u2vyAM
@@ -20429,12 +20493,14 @@ screenIconHighlight_yJ1TRg
 screenIcon_to_yJ1TRg
 screenIcon_ts_yJ1TRg
 screenIcon_yJ1TRg
+screen_1a2dfO
 screen_SE-HpE
 screen_Y-_cgw
 screen_gxtY1y
 screen_pF9DDa
 screenshareIcon_ZbIvmP
 screenshotFrame_iHks5K
+screenshotRow_fBqsWL
 screenshot_iHks5K
 scrimActive_4bGdKr
 scrimFill_4bGdKr
@@ -21454,6 +21520,8 @@ showMoreEmojisArrowCollapsed_Gl3WZ2
 showMoreEmojisArrow_Gl3WZ2
 showMoreEmojis_Gl3WZ2
 showMoreIcon_hbPaoT
+showMoreLineEnd_nAU-CT
+showMoreLineStart_nAU-CT
 showMoreLine_nAU-CT
 showMoreLink_hbPaoT
 showMoreText_hbPaoT
@@ -21769,6 +21837,7 @@ slot_rrcttU
 slot_z264eY
 slot_zj0usA
 slots_bIPr0b
+slowHint_R7QFNr
 slowModeIcon_bbCgC2
 slowModeIcon_eOZJPR
 slowmodeRow_8_Zg56
@@ -21909,11 +21978,9 @@ soundboardImage_hNerlt
 soundboard_EHS2sw
 soundmojiEmoji_t3sUMN
 soundmojiEmoji_uKEb-Y
-sourceIcon_1a2dfO
 sourceIcon_4HfQya
 sourceIcon_kLiT4t
 sourceNameContainer_4HfQya
-sourceName_1a2dfO
 sourceName_4HfQya
 sourceName_mWF9-i
 sourceOrPresetName_kLiT4t
@@ -21923,7 +21990,6 @@ sourcePreviewContainer_4HfQya
 sourcePreviewImage_4HfQya
 sourcePreview_4HfQya
 sourceTypeButtons_AtvFBu
-source_1a2dfO
 source_4HfQya
 source_6QglCi
 source_U7nd7E
@@ -22210,6 +22276,7 @@ spotifyFrame_zRFFR0
 spotifySection_o3hXTo
 spotlightHalo_4bGdKr
 spotlight_mfjrmV
+spreadRow_OPqq5M
 spreadsheet_TLgD1o
 spreadsheet_sBdlOA
 spriteColored_SjG8Ug
@@ -22706,6 +22773,9 @@ stored_iIyjgt
 stores_OrDBUj
 storyContainer_4IOeW0
 storyContent_wpwRpZ
+streakDotDone_OPqq5M
+streakDot_OPqq5M
+streakDots_OPqq5M
 streamCTA_R0WNX5
 streamGame_ZbIvmP
 streamHeaderIcon_1v6-1l
@@ -22781,6 +22851,7 @@ subHeaderText_L_XqWT
 subHeaderText_XBXDcd
 subHeaderText_pEFV0i
 subHeaderText_sIa-bu
+subHeader_1a2dfO
 subHeader_AAMT29
 subHeader_FNz3hO
 subHeader_JZRLB9
@@ -22962,6 +23033,7 @@ subtitle_LPqqme
 subtitle_NXcOin
 subtitle_NkbMg8
 subtitle_RCbKta
+subtitle_RKZKkU
 subtitle_SHuBkB
 subtitle_TNyK-N
 subtitle_TpI-B_
@@ -22986,6 +23058,7 @@ subtitle_srE3KQ
 subtitle_uQ8tbE
 subtitle_x01_g7
 subtitle_xRyu39
+subtleIcon_OPqq5M
 subtle_zEJODa
 successContent_pwDXlN
 successHeader_5tvYxx
@@ -23082,7 +23155,6 @@ summary_kLiT4t
 summary_lY3hud
 summary_tBL6uT
 summary_vY_q7s
-summary_voyE7A
 summary_wfmW80
 summary_yqbgbe
 sunbeamGradient_pGS-85
@@ -23734,6 +23806,7 @@ text_Yg_nqe
 text_YmgG4G
 text_Yo0T3x
 text_Zdr5Tz
+text_ad8ori
 text_b0p2td
 text_bUVZ5n
 text_c0R49h
@@ -23828,7 +23901,6 @@ themeToggleSection_37eplx
 themeToggled_sO1rm5
 theme_sO1rm5
 themeable_K9Xq13
-themedBackdrop_fBqsWL
 themedBackground_2x8-Qn
 themedHeaderMobile_XH4OpX
 themedHeaderMobile_u88IQl
@@ -24303,6 +24375,7 @@ titleGroup_uWfwNv
 titleHeading_ltNcM4
 titleHidden_gjSLrr
 titleHidden_y6j2fV
+titleHighlight_aUm9qh
 titleIcon_7NOr2f
 titleIcon_dzgIu6
 titleIcon_fWPGCD
@@ -24327,6 +24400,7 @@ titleRightIcon_5kshUk
 titleRight_5kshUk
 titleRowIn_gjSLrr
 titleRowOut_gjSLrr
+titleRow_1a2dfO
 titleRow_3tF3Yo
 titleRow_67I0_g
 titleRow_ADcmYX
@@ -24367,6 +24441,7 @@ title_-kuxsn
 title_-weL8h
 title_00XnQ6
 title_03X6FT
+title_1a2dfO
 title_1hp6hz
 title_1nVkKR
 title_2dzrtJ
@@ -24730,6 +24805,7 @@ topRow_J5LrJv
 topRow_ebzPvR
 topRow_gjSLrr
 topRow_qZFuGA
+topSection_1a2dfO
 topSeparator_fXYEi6
 topSpacingWithStoreLinks_NSxlrv
 topSpacingWithoutStoreLinks_NSxlrv
@@ -24927,6 +25003,7 @@ triggerContent_GNlW7Y
 triggerCounterContainer_DpUkVj
 triggerHeader_DpUkVj
 triggerMainContainer_DpUkVj
+triggerPersonalIcon_SkDWjH
 triggerSettingsContainer_DpUkVj
 triggerSwatch_8AjkuS
 triggerText_8AjkuS
@@ -25508,7 +25585,6 @@ variants_pmNLt6
 vendor_6Sxv-M
 venmoIcon_I8rovU
 venmo_clvei5
-verb_voyE7A
 verificationRoleAssigned_gtRsYC
 verificationRoleCard_gtRsYC
 verificationRoleContent_gtRsYC
@@ -25749,7 +25825,9 @@ visualMediaItemContainer_idVBIj
 visual_M5fVqw
 visuallyHidden_M2FQyv
 visuallyHidden_QDEryd
+voiceAvatarSpeaking_OPqq5M
 voiceAvatar_NdapwK
+voiceAvatar_OPqq5M
 voiceBar_t1P8Sn
 voiceButtonsContainer_9U6LUN
 voiceCallWrapper_QKgWuD
@@ -25781,6 +25859,7 @@ voiceChannelsUsers_t1P8Sn
 voiceClipThumbnail_DkTKWs
 voiceCount_NuiW-R
 voiceGroup_tQd2a2
+voiceHudPill_OPqq5M
 voiceIcon_2XOHUw
 voiceIcon_Bu4Al8
 voiceIcon_FyHA_s
@@ -25800,6 +25879,14 @@ voicePanelIntroductionText_9U6LUN
 voicePanelIntroductionWrapper_9U6LUN
 voiceParticipants_2XOHUw
 voicePreview_oM6oxI
+voiceRoomHud_OPqq5M
+voiceScene_OPqq5M
+voiceSeatChair_OPqq5M
+voiceSeatDesk_OPqq5M
+voiceSeatOttoman_OPqq5M
+voiceSeatSofaLeft_OPqq5M
+voiceSeatSofaRight_OPqq5M
+voiceSeat_OPqq5M
 voiceSectionAssets_o3hXTo
 voiceSectionDetails_o3hXTo
 voiceSectionGuildImage_o3hXTo
@@ -26257,6 +26344,7 @@ wrapper__o8_Xq
 wrapper__rPLAA
 wrapper_aD5zqo
 wrapper_aMqvA2
+wrapper_ad8ori
 wrapper_bFFeGy
 wrapper_bNscaX
 wrapper_cELD0n

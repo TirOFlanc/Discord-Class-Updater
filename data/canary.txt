@@ -1302,6 +1302,7 @@ avatarDecoration_Gi8li2
 avatarDecoration_MSDRWg
 avatarDecoration_XpIUHy
 avatarDecoration_mwdTRW
+avatarFallback_cLOX3M
 avatarGridContainer_oGqn3i
 avatarIconContainer_nao4GF
 avatarIconOverlay_7FtMGA
@@ -1326,6 +1327,7 @@ avatarPreviewContainer_i6WTJd
 avatarPreview_lmQhFf
 avatarProgressBarUnitConnectorBase_4kkZbu
 avatarProgressBarUnitConnectorContainer_4kkZbu
+avatarPulse_voyE7A
 avatarSmall_YUoOxm
 avatarSmall_ks3kJR
 avatarSpeakingOutline_ieJ4Sq
@@ -1347,6 +1349,7 @@ avatarUploader_iC_kEw
 avatarVisible_PaSpLC
 avatarWithBackground_m-EqeQ
 avatarWithText_zln_tS
+avatarWrap_cLOX3M
 avatarWrap_voyE7A
 avatarWrapper_7GJfGX
 avatarWrapper_Ag-7tW
@@ -1772,6 +1775,7 @@ bannerBlockContainer_XBXDcd
 bannerButton_C4gRrZ
 bannerButton_oXfkC0
 bannerCard_YuplL1
+bannerCloseButton_cLOX3M
 bannerContainer_Fy07E7
 bannerContainer_TZewe0
 bannerContainer__emG3x
@@ -1871,6 +1875,7 @@ banner_XBXDcd
 banner_Xweo-z
 banner_ZJk0We
 banner_akUibV
+banner_cLOX3M
 banner_fknPy8
 banner_gmkdZC
 banner_j7-L9x
@@ -2473,6 +2478,7 @@ boxContainer_iPIbS8
 boxDimmed_tAQGQi
 boxEdge_JNbpHB
 boxSelected_1HiOnx
+boxTopRow_cLOX3M
 boxVideo_iPIbS8
 box_0JZW4Z
 box_1HiOnx
@@ -4545,6 +4551,7 @@ closeButton_YCKlZ1
 closeButton_ZVQtq6
 closeButton_Zw-dUC
 closeButton_b5g7JS
+closeButton_cLOX3M
 closeButton_d5S8Xh
 closeButton_du1EY3
 closeButton_e76OBR
@@ -4904,7 +4911,9 @@ commandListHeader_CjkT1F
 commandName_2i8Bfm
 commandName_Fz68xB
 commandName_T14dfz
+commandName_cLOX3M
 commandOptionContainer_GdswDh
+commandRow_cLOX3M
 commandTextContainerPlaceholder_CjkT1F
 commandTextContainer_CjkT1F
 command_CjkT1F
@@ -6461,12 +6470,23 @@ contents_ydey4M
 contents_zP64Qk
 contextCanvas_aXPwqM
 contextCommandMessage_2i8Bfm
+contextCommandMeta_cLOX3M
 contextDialog_aXPwqM
 contextHeading_D-AAp3
 contextList_D-AAp3
 contextMenuCaret_K9Xq13
+contextMenuFlyout_cLOX3M
+contextMenuItemFocused_cLOX3M
+contextMenuItemLeft_cLOX3M
+contextMenuItem_cLOX3M
 contextMenuNub_K9Xq13
+contextMenuPanel_cLOX3M
+contextMenuSeparator_cLOX3M
 contextMenu_Bu4Al8
+contextRowActive_cLOX3M
+contextRowItem_cLOX3M
+contextRow_cLOX3M
+contextSubmenuPanel_cLOX3M
 context_HMJaME
 context_lY3hud
 context_zD7Xoh
@@ -7805,7 +7825,6 @@ divider_JG2DGL
 divider_Jr2nWU
 divider_K3du_B
 divider_KBtu3r
-divider_KUyZhJ
 divider_KVIPhV
 divider_LajYMK
 divider_Lh6jXA
@@ -7845,6 +7864,7 @@ divider_bNscaX
 divider_bPviaV
 divider_bWT6VE
 divider_c0tu5x
+divider_cLOX3M
 divider_cXmH6r
 divider_dCw_12
 divider_dlyOyM
@@ -7894,6 +7914,8 @@ divider_y75PxA
 divider_yKeh5i
 divider_zjGJlN
 dividierIcon_ZVlcwN
+dmChatWrap_1RO4xv
+dmColumn_1RO4xv
 dmHeaderActivityStatusClickable_z_gUBg
 dmHeaderActivityStatus_z_gUBg
 dmIconContainer_hm_rAU
@@ -7923,7 +7945,6 @@ dotOnline_9dea1c
 dotOnline_E7xgJz
 dotOnline_hYPoP0
 dotOut_oJuRbG
-dotPulse_voyE7A
 dotRunning_wfmW80
 dotSelected_7N-Bri
 dotSeparatedRow_q-l2Gj
@@ -7962,7 +7983,6 @@ dot_oXifRZ
 dot_q-l2Gj
 dot_vIzQWQ
 dot_vTUVyc
-dot_voyE7A
 dot_wfmW80
 dot_x01_g7
 dot_yFHu6Z
@@ -8006,6 +8026,7 @@ draftBadgeContainer_AWLkYu
 draftBadge_S0d6w-
 draftBadge__15efM
 draftBadge_jGF6_I
+draftHintRow_cLOX3M
 draftSpinner_fFIeP2
 draftTag_aJHRQn
 draftTag_krOYhC
@@ -9802,6 +9823,7 @@ footerSpacer_cakDOb
 footerSpacing_IRnLy8
 footerSpacing_yZ_lS-
 footerSplit_1a2dfO
+footerStack_cLOX3M
 footerStartWithBack_dJk4eQ
 footerStart_dJk4eQ
 footerSupportedPlatformIconContainer_LlTAVD
@@ -10730,6 +10752,7 @@ groupIcon_DKMuWq
 groupLabel_M3qk4j
 groupLabel_QbZ2-g
 groupLevelUp_3lradj
+groupList_cLOX3M
 groupListings_HJQrQL
 groupMainContent_DKMuWq
 groupMention_7fIz3h
@@ -12290,6 +12313,7 @@ highlighted_J1Adu_
 highlighted_TBNqol
 highlighted_lmQhFf
 hintAsset_IxwVgM
+hintIcon_cLOX3M
 hintSubtleText_x30rfK
 hintText_VEvtF1
 hintText_x30rfK
@@ -12607,7 +12631,7 @@ iconSizeSmaller_qqAqr1
 iconSizeSmol_qqAqr1
 iconSizeXLarge_qqAqr1
 iconSize_bLMKT5
-iconSlot_kSeRZA
+iconSlot_junHV-
 iconSlot_qROSAv
 iconSummaryContainer_kLiT4t
 iconTextContainerCondensed_HehSfW
@@ -12864,8 +12888,8 @@ icon_jgBSi6
 icon_jgizwB
 icon_jh4URK
 icon_jqZBm0
+icon_junHV-
 icon_kLiT4t
-icon_kSeRZA
 icon_kU31IU
 icon_kUYmc2
 icon_kZsfZm
@@ -12955,6 +12979,7 @@ identity_LykhGT
 identity_NQAo10
 identity_Onlfe1
 identity_R-K6-V
+identity_cLOX3M
 identity_dhbHaH
 identity_qROSAv
 identity_riTqay
@@ -16021,6 +16046,7 @@ nameGlow_Wo4EpK
 nameGroup_3emZAO
 nameNormal_ZbIvmP
 namePane_wfmW80
+nameRow_cLOX3M
 nameRow_lQmb3C
 nameRow_xcDWbx
 nameSection_BOOBu-
@@ -19530,6 +19556,7 @@ renewalMutationNotice_4VCFtm
 renewalMutationNotice_RTvmVT
 renewalOption_9unfHF
 renewalOptions_9unfHF
+reopenPill_1RO4xv
 reorderBlockedNotice_vhuLMo
 reorderableGroupSection_r03v5M
 replay_vDbele
@@ -20528,6 +20555,7 @@ scrim_ESecGU
 scrim_Zw-dUC
 scrim_cNDDnH
 scrim_od1dl1
+scrollBody_cLOX3M
 scrollBoth_KXPGIh
 scrollBoth_s64Ydp
 scrollButtonEnd_9cZX5o
@@ -20969,11 +20997,11 @@ section_Yz876C
 section_ZAslXe
 section_ZcHFUr
 section__oMJOu
-section__xoAVS
 section_aOF6YT
 section_aXPwqM
 section_bYuL-p
 section_bnpVhc
+section_cLOX3M
 section_cR4ic2
 section_cpKOhU
 section_dnhlNI
@@ -21015,6 +21043,8 @@ sectionsContainer_liAO31
 sectionsContainer_tOQHbK
 sections_0aktaC
 sections_473JMi
+sections__xoAVS
+sections_junHV-
 sections_kSeRZA
 sections_lxXNl5
 sections_oUysNb
@@ -21310,7 +21340,6 @@ serverHeading_OjQA3T
 serverHeading_Yg_nqe
 serverIcon_OjQA3T
 serverIcon_Yg_nqe
-serverIcon__xoAVS
 serverIcon_n-XI9_
 serverInfo_KMgdsK
 serverInfo_WLmcxR
@@ -21439,7 +21468,11 @@ share_xvJRtY
 sharedByContainer_-iD5lj
 sharedBy_-iD5lj
 sharedTitle_-iD5lj
+sheetSidebar_cLOX3M
+sheetStandaloneWrap_cLOX3M
+sheetStandalone_cLOX3M
 sheet_Ybm74p
+sheet_cLOX3M
 shelfBlock_dg2ugo
 shelfButtonCloseButton_vXFZs9
 shelfCardBackground_kY8v10
@@ -21599,6 +21632,8 @@ sidebarResizeHandle_pog62O
 sidebarScrollable_EDKX0U
 sidebarSearch_7fIz3h
 sidebarSeparator_0AA5nk
+sidebarSlideCollapsed_1RO4xv
+sidebarSlide_1RO4xv
 sidebarTabBar_XtY2mm
 sidebarTitleRow_qVXIsE
 sidebarVisible_DwQMm_
@@ -22261,7 +22296,9 @@ splash_9dea1c
 splash_Jr2nWU
 splash_hYPoP0
 splash_oEq_gK
+splitBody_1RO4xv
 splitGroup_lbddpW
+splitRoot_1RO4xv
 splitSidebarIcon_ajKoHp
 split_6IM8hR
 split_p1llMl
@@ -23001,7 +23038,6 @@ subscriptionsContainer_w3PABY
 subscriptions_eQKtAK
 subsectionContainer_zYsR7a
 subsectionLabel__ThwoA
-subsection_kSeRZA
 subtextError_-uIKIT
 subtextLineClamp_M3qk4j
 subtext_-sNOnG
@@ -23494,6 +23530,7 @@ tag_McxBUZ
 tag_NLWYKA
 tag_Zil16i
 tag__Bgzj0
+tag_cLOX3M
 tag_ersBlu
 tag_fXYEi6
 tag_isqatr
@@ -23562,6 +23599,8 @@ targetMember_LajYMK
 targetMessage_LajYMK
 targetOnboarding_LajYMK
 targetPermission_LajYMK
+targetPreviewCopy_cLOX3M
+targetPreviewLeft_cLOX3M
 targetRole_LajYMK
 targetStageInstance_LajYMK
 targetSticker_LajYMK
@@ -24393,6 +24432,7 @@ titleHeading_ltNcM4
 titleHidden_gjSLrr
 titleHidden_y6j2fV
 titleHighlight_aUm9qh
+titleIcon_55he1P
 titleIcon_7NOr2f
 titleIcon_dzgIu6
 titleIcon_fWPGCD
@@ -24838,6 +24878,20 @@ top_W6gbBa
 top_hqoWiU
 top_t1P8Sn
 top_v8co33
+topbarAvatarFallback_cLOX3M
+topbarBody_cLOX3M
+topbarHeaderRow_cLOX3M
+topbarIdentity_cLOX3M
+topbarResizeGapActive_cLOX3M
+topbarResizeGap_cLOX3M
+topbarScrollArea_cLOX3M
+topbarScrollContent_cLOX3M
+topbarSlideCollapsed_1RO4xv
+topbarSlideInner_1RO4xv
+topbarSlide_1RO4xv
+topbarStack_cLOX3M
+topbarStaticGap_cLOX3M
+topbar_cLOX3M
 topicArrow_E31ytM
 topicCharacterCount_ETPWMZ
 topicClickTarget_pVbL3l
@@ -25057,6 +25111,7 @@ truncatingItemPortrait_KzYe0w
 truncatingItem_KzYe0w
 truncatingText_Gl3WZ2
 truncatingText_Mel1Ue
+tryButton_cLOX3M
 tryItOutButton_UjGug2
 tryItOutButtons_A7cGXu
 tryItOutLayout_DabBgV
